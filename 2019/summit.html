@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+  <title>IndieWeb Summit 2019 - Portland, Oregon</title>
+
+
+  <link rel="stylesheet" type="text/css" href="/semantic/semantic.min.css">
+  <link rel="stylesheet" type="text/css" href="/assets/icomoon/style.css">
+  <link rel="stylesheet" type="text/css" href="/assets/styles.css?2">
+  <link rel="stylesheet" href="/assets/leaflet/leaflet.css" />
+  <script src="/assets/jquery-3.7.1.min.js"></script>
+  <script src="/semantic/semantic.min.js"></script>
+  <script src="/assets/leaflet/leaflet.js"></script>
+
+  <meta property="og:url" content="https://2019.indieweb.org/summit">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IndieWeb Summit - June 29-30, 2019 - Portland, Oregon">
+  <meta property="og:description" content="The ninth annual gathering for independent web creators of all kinds, graphic artists, designers, UX engineers, coders, hackers, to share ideas, create and improve their personal websites, and build upon each others creations.">
+  <meta property="og:image" content="https://2019.indieweb.org/images/indieweb-summit-venues.jpg">
+
+  <script>
+  $(document)
+    .ready(function() {
+
+      // fix menu when passed
+      $('.masthead')
+        .visibility({
+          once: false,
+          onBottomPassed: function() {
+            $('.fixed.menu').transition('fade in');
+          },
+          onBottomPassedReverse: function() {
+            $('.fixed.menu').transition('fade out');
+          }
+        })
+      ;
+
+      // create sidebar and attach to menu open
+      $('.ui.sidebar')
+        .sidebar('attach events', '.toc.item')
+      ;
+
+    })
+  ;
+  </script>
+  <style>
+    body.show-banner {
+      padding-top: 40px !important;
+    }
+    body.show-banner .top.menu {
+      top: 40px;
+    }
+  </style>
+</head>
+<body class="h-event -show-banner">
+
+<!--
+<div style="display: block; position: fixed; top: 0; height: 40px; width: 100%; background: #E63630; text-align: center; z-index: 1000; color: white;">
+  <div style="padding: 10px;">
+    New: <a href="https://aaronparecki.com/2018/06/23/5/indieweb-summit" style="color: white; font-style: bold; text-decoration: underline;">Final details for IndieWeb Summit!</a>
+  </div>
+</div>
+-->
+
+<!-- Following Menu -->
+<div class="ui large top fixed hidden menu">
+  <div class="ui container">
+        <a class="active item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#travel-assistance">Travel Assistance</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+<!--
+    <div class="right menu">
+      <div class="item">
+        <a class="ui primary button">Sign Up</a>
+      </div>
+    </div>
+ -->
+  </div>
+</div>
+
+<!-- Sidebar Menu -->
+<div class="ui vertical inverted sidebar menu">
+      <a class="active item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#travel-assistance">Travel Assistance</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+</div>
+
+
+<!-- Page Contents -->
+<div class="pusher">
+  <div class="ui inverted vertical masthead center aligned segment gold-bkg">
+
+    <div class="ui container">
+      <div class="ui large secondary inverted pointing menu">
+        <a class="toc item">
+          <i class="sidebar icon"></i>
+        </a>
+            <a class="active item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#travel-assistance">Travel Assistance</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+      </div>
+    </div>
+
+    <div class="ui text container event-header">
+
+      <h1 class="ui inverted header p-name">
+        IndieWeb Summit      </h1>
+
+      <h2>June 29-30, 2019</h2>
+      <h2>Portland, Oregon</h2>
+
+
+      <p class="summary p-summary">The ninth annual gathering for independent web creators of all kinds, graphic artists, designers, UX engineers, coders, hackers, to share ideas, create and improve their personal websites, and build upon each others creations.</p>
+
+    </div>
+
+  </div>
+
+<!--
+  <div class="ui vertical stripe segment" id="register">
+    <div class="ui text container">
+      <h3 class="ui header">Register</h3>
+
+
+
+    </div>
+  </div>
+-->
+  <div class="ui vertical stripe segment" id="code-of-conduct">
+    <div class="ui text container">
+      <h3 class="ui header">Code of Conduct</h3>
+      <p>All participants are expected to follow the
+        <a href="https://indieweb.org/code-of-conduct">IndieWeb Code of Conduct</a>
+        and the
+        <a href="https://www.mozilla.org/en-US/about/governance/policies/participation/">Mozilla Community Participation Guidelines</a>.
+        We take this seriously, and by attending IndieWeb Summit you agree to do the same.</p>
+      <p>Need help? You can reach the IndieWeb Code of Conduct responders through the email below.
+        Responders will be monitoring this email address throughout the event.</p>
+      <ul>
+        <li><a href="mailto:conduct@2019.indieweb.org">conduct@2019.indieweb.org</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ui vertical stripe segment h-feed" id="rsvps">
+    <div class="ui text container">
+      <h3 class="ui header" id="registrations-rsvps">Registrations</h3><div class="rsvps">          <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/summit/28253fec7af0c6042db8158037dcec03.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Christopher Russel Thomson                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://tomasquinones.com">                <img src="https://2019.indieweb.org/img/summit/a8075654470bc40bcfa55c8277d5d286.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://tomasquinones.com" class="p-name u-url">                  Tomas Quinones                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://sammenza.com/">                <img src="https://2019.indieweb.org/img/summit/c32a3e971690c723d6ba3a2f04caa5e1.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://sammenza.com/" class="p-name u-url">                  Sam Menza                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://andigalpern.com">                <img src="https://2019.indieweb.org/img/summit/c82c6e3e77c73f35003c5f2d28927bfb.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://andigalpern.com" class="p-name u-url">                  Andi Galpern                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://mitchkiah.com">                <img src="https://2019.indieweb.org/img/summit/f381d56ad4d2cd8691eda772fb150360.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://mitchkiah.com" class="p-name u-url">                  Mitch Kiah                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://debone.com">                <img src="https://2019.indieweb.org/img/summit/b222266bf63f3f6ae08315391f168f11.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://debone.com" class="p-name u-url">                  Kevin Ferguson                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://upon2020.com/">                <img src="https://2019.indieweb.org/img/summit/88ded01f5ac55b85bb3dd544dce38989.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://upon2020.com/" class="p-name u-url">                  Johannes Ernst                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/summit/018950acc3def74da03ee6836015a9e9.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  David N Patterson                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://jamey.thesharps.us">                <img src="https://2019.indieweb.org/img/summit/f514e16f2628e9679b81e3a7639e5df4.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://jamey.thesharps.us" class="p-name u-url">                  Jamey Sharp                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://nadreck.me">                <img src="https://2019.indieweb.org/img/summit/be734a89580487cf0ac236d1129b2470.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://nadreck.me" class="p-name u-url">                  Nabil Maynard                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://afitnerd.com">                <img src="https://2019.indieweb.org/img/summit/7538cb52678b6bd938b2a5441c81ddc6.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://afitnerd.com" class="p-name u-url">                  Micah Silverman                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://www.zoe-schiffer.com/">                <img src="https://2019.indieweb.org/img/summit/b4f65bb1bbdb1ca82a66aaa8ef091296.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://www.zoe-schiffer.com/" class="p-name u-url">                  Zoe Schiffer                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://matthewmcvickar.com">                <img src="https://2019.indieweb.org/img/summit/1391626bdfedd775b8426e7b821b31ec.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://matthewmcvickar.com" class="p-name u-url">                  Matthew McVickar                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/summit/075c4720bfe3dd66d8e9e213d268d7cc.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Ariana Lutterman                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://jaredwhite.com">                <img src="https://2019.indieweb.org/img/summit/a5c250d002fefef2418f9eae5a9a418c.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://jaredwhite.com" class="p-name u-url">                  Jared White                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://ki.tt/">                <img src="https://2019.indieweb.org/img/summit/e39a5ae6143f512a323bf10eeda6b0bb.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://ki.tt/" class="p-name u-url">                  Kitt Hodsden                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://mjordan.codes">                <img src="https://2019.indieweb.org/img/summit/33546cd3ab862e920471f4dfca317112.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://mjordan.codes" class="p-name u-url">                  Jordan Brady                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://nuggit.nu">                <img src="https://2019.indieweb.org/img/summit/2438851dde62e8e7790103049746ec00.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://nuggit.nu" class="p-name u-url">                  Nagisa Day                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/summit/ea7ec0ace872e52a2a4dde59f8c88dbe.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Katie Johnson                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/summit/01c1552554b38af6ba1cbe6e3ee17cf2.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Troy Howard                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://cathieleblanc.com">                <img src="https://2019.indieweb.org/img/summit/b7c9a93424703cb464c70ddf48c870cf.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://cathieleblanc.com" class="p-name u-url">                  Cathie LeBlanc                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/summit/a04c92a2bd748de23ed68c673ba2fbd4.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  John Karabaic                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://ashlin.me">                <img src="https://2019.indieweb.org/img/summit/1ba10eed69be6682e650307c4eea422a.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://ashlin.me" class="p-name u-url">                  Ashlin Aronin                </a>              </div>
+            </div>
+          </div>
+          <div class="rsvp">
+        <div class="profile-info">
+          and 4 private registrations
+        </div>
+      </div></div><div style="clear:both;"></div><h3 class="ui header" id="remote-participants-rsvps">Remote Participants</h3><div class="rsvps">          <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://jacklenox.com">                <img src="https://2019.indieweb.org/img/summit/7f79de290df8acb471eb4327d9c82e3b.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://jacklenox.com" class="p-name u-url">                  Jack Lenox                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://schettler.net">                <img src="https://2019.indieweb.org/img/summit/e28e2b8b39b8c503f72aa24ae328ede0.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://schettler.net" class="p-name u-url">                  Olav Schettler                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://micro.welltempered.net">                <img src="https://2019.indieweb.org/img/summit/26b12b069a1f96e0d53cb77e4927e96a.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://micro.welltempered.net" class="p-name u-url">                  Jean MacDonald                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://wojtekzajac.com">                <img src="https://2019.indieweb.org/img/summit/8d5abf30fb7a47fff8f9a44138db6dec.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://wojtekzajac.com" class="p-name u-url">                  Wojtek Zając                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://lzahq.tech">                <img src="https://2019.indieweb.org/img/summit/f1945bb87f8cb795a3a4555ad627be12.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://lzahq.tech" class="p-name u-url">                  Lance Allen                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://antilogo.org">                <img src="https://2019.indieweb.org/img/summit/622781701dfc6eaab1278340e600dac8.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://antilogo.org" class="p-name u-url">                  Adam Frank                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://kreative8kristina.wordpress.com">                <img src="https://2019.indieweb.org/img/summit/e0751695d1eb890df1106139e976e145.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://kreative8kristina.wordpress.com" class="p-name u-url">                  Kristina Rattliff                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://cdc/csproject.org/">                <img src="https://2019.indieweb.org/img/summit/296f648a3d497a3b84209ea249cbb624.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://cdc/csproject.org/" class="p-name u-url">                  Grant Gibson                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://omz13.com">                <img src="https://2019.indieweb.org/img/summit/c8c2554d7921fd70e7eaffb0f40ca697.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://omz13.com" class="p-name u-url">                  David Somers                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://www.danielsjourney.com/">                <img src="https://2019.indieweb.org/img/summit/7062cc4896ef49e77a87e1d417ed9f45.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://www.danielsjourney.com/" class="p-name u-url">                  Daniel Miller                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://mcr.ai">                <img src="https://2019.indieweb.org/img/summit/74afb3acf83f1aaa893b0db89be75169.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://mcr.ai" class="p-name u-url">                  Michael R                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://nelkat.net">                <img src="https://2019.indieweb.org/img/summit/86d0d486f2899ac97282c762a0ccb6c2.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://nelkat.net" class="p-name u-url">                  Eleanor Katharine Cass                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://scottgruber.me">                <img src="https://2019.indieweb.org/img/summit/85cb787b197ac0669fdd45b5bdb4ba87.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://scottgruber.me" class="p-name u-url">                  Scott Gruber                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://willtmonroe.com">                <img src="https://2019.indieweb.org/img/summit/ecb0c30367e515b44b9d6a65c2a69dfd.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://willtmonroe.com" class="p-name u-url">                  Will Monroe                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://sandeep.shetty.in">                <img src="https://2019.indieweb.org/img/summit/64a4d7587e6e3db5b5ff8152b25eb1bc.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://sandeep.shetty.in" class="p-name u-url">                  Sandeep Shetty                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://www.marcus-povey.co.uk">                <img src="https://2019.indieweb.org/img/summit/2e0c5122591f892a68d6a89f272077e6.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://www.marcus-povey.co.uk" class="p-name u-url">                  Marcus Povey                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://infominer.id">                <img src="https://2019.indieweb.org/img/summit/ad2400f2512c9abb4c213a80dc0180e8.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://infominer.id" class="p-name u-url">                  Info Miner                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://www.jessmahler.com">                <img src="https://2019.indieweb.org/img/summit/5cd9f37a3c0916293e187aa152ca77bb.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://www.jessmahler.com" class="p-name u-url">                  Jess Mahler                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://www.spiderpi.com">                <img src="https://2019.indieweb.org/img/summit/d544b4f307565413f24af61ab2bba605.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://www.spiderpi.com" class="p-name u-url">                  Sarah Wentworth                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://blog.jasongreen.net">                <img src="https://2019.indieweb.org/img/summit/e581507dcaae185e456b99f74acf07b7.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://blog.jasongreen.net" class="p-name u-url">                  Jason Green                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://sadik.goifnetwork.org">                <img src="https://2019.indieweb.org/img/summit/f0a18340b3d461d9ef7b2c7a0c9dbcde.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://sadik.goifnetwork.org" class="p-name u-url">                  Sadik Shahadu                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://dougbeal.com">                <img src="https://2019.indieweb.org/img/summit/faf2df017df6b3f44339a37ed6f46302.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://dougbeal.com" class="p-name u-url">                  Douglas Beal                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://fossilsandshit.com/">                <img src="https://2019.indieweb.org/img/summit/de6cc0d6ccdedd3049202805c103286f.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://fossilsandshit.com/" class="p-name u-url">                  Jonathan Tennant                </a>              </div>
+            </div>
+          </div>
+          <div class="rsvp">
+        <div class="profile-info">
+          and 3 private registrations
+        </div>
+      </div></div><div style="clear:both;"></div>
+      <h3 class="ui header" id="indie-rsvps">Indie RSVPs</h3>
+
+      <p>See <a href="https://indieweb.org/RSVP">indieweb.org/RSVP</a> for instructions on how to create an RSVP post. Once you've created the RSVP post which links to this page, send a Webmention and you'll appear below! Please make sure to still register for a ticket above though!</p>
+
+      <div class="rsvps">
+  <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://aaronparecki.com/"><img src="/img/summit/989072e275bbc02fd0b06dbf891dd14f.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://aaronparecki.com/" class="p-name u-url">Aaron Parecki</a>
+      </div>
+      <div class="permalink"><a href="https://aaronparecki.com/2019/03/11/4/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://gregorlove.com/"><img src="/img/summit/890838ae4ff9c522bf6f30970234b6d0.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://gregorlove.com/" class="p-name u-url">gRegor Morrill</a>
+      </div>
+      <div class="permalink"><a href="https://gregorlove.com/2019/03/im-attending-indieweb-summit-2019/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://cleverdevil.io/profile/cleverdevil"><img src="/img/summit/190b559b52b1ef0d56368562f97ba44c.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://cleverdevil.io/profile/cleverdevil" class="p-name u-url">Jonathan LaCour</a>
+      </div>
+      <div class="permalink"><a href="https://cleverdevil.io/2019/yes-looking-forward-to-attending-my-third-consecutive-indieweb-summit">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://david.shanske.com/"><img src="/img/summit/facb13973a345b2eacfd79d25264582c.png" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://david.shanske.com/" class="p-name u-url">David Shanske</a>
+      </div>
+      <div class="permalink"><a href="https://david.shanske.com/2019/04/14/2778/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://v2.jacky.wtf"><img src="/img/summit/798801545ed59267484bc1f0d1714b73.png" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://v2.jacky.wtf" class="p-name u-url">Jacky Alciné</a>
+      </div>
+      <div class="permalink"><a href="https://v2.jacky.wtf/post/43ed8066-19df-4c39-92bb-df2e84b87714">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://unicyclic.com/mal"><img src="/img/summit/6a86a65c4e90ed8f06b38b7bf01a589a.png" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://unicyclic.com/mal" class="p-name u-url">Malcolm Blaney</a>
+      </div>
+      <div class="permalink"><a href="https://unicyclic.com/mal/2019-04-18-1784857802">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://jackjamieson.net/author/jackjamieson/"><img src="/img/summit/d887362db95af9613f2c30abdf58d479.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://jackjamieson.net/author/jackjamieson/" class="p-name u-url">Jack Jamieson</a>
+      </div>
+      <div class="permalink"><a href="https://jackjamieson.net/5218-2/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://tantek.com/"><img src="/img/summit/b2c1b2bbd7d343411f46dcc696767f42.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://tantek.com/" class="p-name u-url">Tantek Çelik</a>
+      </div>
+      <div class="permalink"><a href="https://tantek.com/2019/114/t1/indieweb-summit">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://tinysubversions.com"><img src="/img/summit/a225a2dd8d2f635197575f9749e2e9bb.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://tinysubversions.com" class="p-name u-url">Darius Kazemi</a>
+      </div>
+      <div class="permalink"><a href="http://tinysubversions.com/indieweb/replies/0002.html">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://werd.io/profile/benwerd"><img src="/img/summit/0c8283364492e69f61b7e31cfc222759.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://werd.io/profile/benwerd" class="p-name u-url">Ben Werdmüller</a>
+      </div>
+      <div class="permalink"><a href="https://werd.io/2019/yes-cant-wait">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://herestomwiththeweather.com/"><img src="/img/summit/2718a2ffce8518798ef00e2fa3f77653.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://herestomwiththeweather.com/" class="p-name u-url">Tom Brown</a>
+      </div>
+      <div class="permalink"><a href="https://herestomwiththeweather.com/2019/05/28/indieweb-summit-2019/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://caffeinewitch.tech/profile/ketudb"><img src="/img/summit/ab45909de618b88c6f9759279143397c.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://caffeinewitch.tech/profile/ketudb" class="p-name u-url">Keturah</a>
+      </div>
+      <div class="permalink"><a href="https://caffeinewitch.tech/2019/05/yes-im-thinking-ill-probably-try-to-go-to-this">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://boffosocko.com/"><img src="/img/summit/238eba418dc53cb5bfc951166efe1c76.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://boffosocko.com/" class="p-name u-url">Chris Aldrich</a>
+      </div>
+      <div class="permalink"><a href="https://boffosocko.com/2019/05/30/55753006/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://quickthoughts.jgregorymcverry.com/profile/jgmac1106"><img src="/img/summit/4763c126234a3ef3a41330fa52793e8f.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://quickthoughts.jgregorymcverry.com/profile/jgmac1106" class="p-name u-url">Greg McVerry</a>
+      </div>
+      <div class="permalink"><a href="https://quickthoughts.jgregorymcverry.com/2019/06/04/yes-looking-forward-to-my-second-summit">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://benjaminturner.me"><img src="/img/summit/33abb370b0bd1ee34fb5ab5ffd52c086.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://benjaminturner.me" class="p-name u-url">Benjamin Turner</a>
+      </div>
+      <div class="permalink"><a href="https://benjaminturner.me/events/indie-web-camp-2019/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://davepeck.org/"><img src="/img/summit/0921e1a2470149ccab855469d71eb219.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://davepeck.org/" class="p-name u-url">Dave Peck</a>
+      </div>
+      <div class="permalink"><a href="https://davepeck.org/extras/rsvp/indieweb-summit-2019/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="http://flak.is/"><img src="/img/summit/e61628ea2821f2b1fcb287b1274e4b9f.png" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="http://flak.is/" class="p-name u-url">Istvan</a>
+      </div>
+      <div class="permalink"><a href="https://flak.is/events.html">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://www.orangemoose.com/blog/?author=1"><img src="/img/summit/9bf68ae6141232d19bbe11d754482df0.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://www.orangemoose.com/blog/?author=1" class="p-name u-url">David Bryant</a>
+      </div>
+      <div class="permalink"><a href="https://www.orangemoose.com/blog/?p=136">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://nite-lite.net/mime"><img src="/img/summit/bf08648fe2e443915a8da790ffc82bf0.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://nite-lite.net/mime" class="p-name u-url">Mime Čuvalo</a>
+      </div>
+      <div class="permalink"><a href="https://nite-lite.net/mime/diary/IndieWeb-2019-U7q7e-xR5x">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="http://www.anomalily.net"><img src="/img/summit/8f4ff1652ccd49605d99aebf74d99348.png" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="http://www.anomalily.net" class="p-name u-url">Lillian Karabaic</a>
+      </div>
+      <div class="permalink"><a href="http://anomalily.net/indie-web-summit/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://myravery.me/"><img src="/img/summit/a2f30ccb1c71b4d0374130b334c00efb.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://myravery.me/" class="p-name u-url">Miriam Avery</a>
+      </div>
+      <div class="permalink"><a href="https://myravery.me/2019/06/06/indieweb-summit-portland/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://donp.org"><img src="/img/summit/fc64a82c1eecafb0d2c5a2828d6ddf3a.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://donp.org" class="p-name u-url">Don Park</a>
+      </div>
+      <div class="permalink"><a href="https://donp.org/blog/2019/06/25/indiewebcamp">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://www.maxwelljoslyn.com"><img src="/assets/no-photo.png" width="48" height="48" class="photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://www.maxwelljoslyn.com" class="p-name u-url">Maxwell Joslyn</a>
+      </div>
+      <div class="permalink"><a href="https://www.maxwelljoslyn.com/pages/indiewebcamp">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="http://beesbuzz.biz/"><img src="/img/summit/64f320b59743728e9d5bf718e63570cb.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="http://beesbuzz.biz/" class="p-name u-url">fluffy</a>
+      </div>
+      <div class="permalink"><a href="http://beesbuzz.biz/blog/8519-IndieWeb-Summit-2019">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://beesbuzz.biz/"><img src="/img/summit/70ddd034e5cc3a3c405f14c492c846fe.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://beesbuzz.biz/" class="p-name u-url">fluffy</a>
+      </div>
+      <div class="permalink"><a href="https://beesbuzz.biz/blog/8519-IndieWeb-Summit-2019">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://www.maxwelljoslyn.com"><img src="/assets/no-photo.png" width="48" height="48" class="photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://www.maxwelljoslyn.com" class="u-url">www.maxwelljoslyn.com</a>
+      </div>
+      <div class="permalink"><a href="https://www.maxwelljoslyn.com/indiewebcamp2019">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://martymcgui.re/"><img src="/img/summit/ec3fe1470408d505ac5f29503c4ed317.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://martymcgui.re/" class="p-name u-url">Marty McGuire</a>
+      </div>
+      <div class="permalink"><a href="https://martymcgui.re/2019/03/11/140224/">permalink</a></div>
+    </div>
+  </div>
+  </div>
+<div style="clear:both;"></div>
+
+    </div>
+  </div>
+
+
+
+  <div class="ui vertical stripe segment" id="schedule">
+    <div class="ui text container">
+      <h3 class="ui header">Schedule</h3>
+      <p>
+  <i class="calendar icon"></i> <time class="dt-start" datetime="2019-06-29">June 29</time>-<time class="dt-end" datetime="2019-06-30">30</time>, 2019<br/>
+  <i class="marker icon"></i> <span class="h-card p-location"><span class="p-name">Mozilla</span>, <span class="p-street-address">1120 NW Couch St #320</span>, <span class="p-locality">Portland</span>, <span class="p-region">Oregon</span></span>
+</p>
+
+<div class="schedule-grid">
+  <div class="day h-event">
+    <div class="header gold-bkg">
+      <time class="dt-start" datetime="2019-06-28T17:30:00-0700">Friday, June 28</time><br/>
+      <span class="featured p-name">Pre-Summit Meetup</span>
+    </div>
+    <div class="summary p-description">
+      The Pre-Summit Meetup is an informal social meetup for IndieWeb Summit participants to catch up and get to know each other before the summit.
+    </div>
+    <div class="details">
+      <ul>
+        <li><span class="time">17:30</span> <span class="featured">Pre-Summit Meetup!</span></li>
+      </ul>
+      <span class="p-location h-card"><a class="p-name u-url" href="http://www.pinestreetpdx.com/">Pine Street Market</a><br/><span class="p-street-address">126 SW 2nd St.</span></span>
+      <p style="font-size:0.8em; margin-top: 1em;">Pine Street Market is an indoor food hall with a wide variety of food and drink options.</p>
+    </div>
+  </div>
+  <div class="day">
+    <div class="header orange-bkg">
+      Saturday, June 29<br/>
+      <span class="featured">Keynotes &amp; Discussions</span>
+    </div>
+    <div class="summary">
+      Day 1 starts with keynotes, including major milestones, accomplishments in the past year, and demos, then BarCamp-style brainstorming and discussion sessions.
+    </div>
+    <div class="details">
+      <ul>
+        <li><span class="time">09:00</span> Doors open, badges, coffee, and breakfast!</li>
+        <li><span class="time">10:00</span> <span class="featured"><a href="https://indieweb.org/2019/Schedule#Keynotes">Keynotes</a></span></li>
+        <li><span class="time">11:00</span> Lightning Intros &amp; Personal Site Demos</li>
+        <li><span class="time">12:00</span> Group photo &amp; decentralized lunch</li>
+        <li><span class="time">13:30</span> Session Proposals &amp; Scheduling</li>
+        <li><span class="time">14:00</span> Sessions (45 minute slots)</li>
+        <li><span class="time">17:30 - 17:45</span> Day 1 closing session</li>
+      </ul>
+    </div>
+  </div>
+  <div class="day">
+    <div class="header red-bkg">
+      Sunday, June 30<br/>
+      <span class="featured">Create, Hack, Demo!</span>
+    </div>
+    <div class="summary">
+      Day 2 is for making things on and for your personal site! Collaborate with others or work on your own to improve at least one thing on your personal site, no matter how small or how epic.
+    </div>
+    <div class="details">
+      <ul>
+        <li><span class="time">09:00</span> Doors open, badges, coffee, and breakfast!</li>
+        <li><span class="time">09:30</span> Day 2 session scheduling</li>
+        <li><span class="time">10:00</span> <span class="featured">IndieWeb Creating:</span> <br/>IndieWeb 101, IndieWebifying your WordPress, Dev intro to indieweb building blocks</li>
+        <li><span class="time">11:00</span> Start creating!</li>
+        <li><span class="time">12:00</span> Group photo &amp; catered lunch</li>
+        <li><span class="time">13:00</span> Creating sessions continue</li>
+        <li><span class="time">16:00</span> Demos</li>
+        <li><span class="time">17:30</span> <span class="featured">Closing Keynote</span></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<br/>
+<p>View the <a href="https://indieweb.org/2019/Schedule">full schedule grid</a> on the IndieWeb wiki for the latest updates.</p>
+
+
+
+<h3 class="ui header" id="keynotes">Keynotes</h3>
+<div class="keynote-speakers">
+
+  <div class="speaker">
+    <a href="https://tantek.com/"><img src="/images/tantek.jpg"/></a>
+    <p class="name">Tantek<br/> Çelik</p>
+    <p class="role">State of the IndieWeb</p>
+  </div>
+
+  <div class="speaker">
+    <a href="https://kitt.hodsden.org/"><img src="/images/kitt-hodsden.jpg"/></a>
+    <p class="name">Kitt<br/> Hodsden</p>
+    <p class="role">On Contractions &amp; Expansions</p>
+  </div>
+
+  <div class="speaker">
+    <a href="https://mjordan.codes/"><img src="/images/mjordan.jpg"/></a>
+    <p class="name">mJordan<br/>&nbsp;</p>
+    <p class="role">Changing My Domain</p>
+  </div>
+
+  <div class="speaker">
+    <a href="https://martymcgui.re/"><img src="/images/schmarty.jpg"/></a>
+    <p class="name">Marty<br/> McGuire</p>
+    <p class="role">Own Your Mobile Experience</p>
+  </div>
+
+  <div class="speaker">
+    <a href="https://jacky.wtf/"><img src="/images/jacky.jpg"/></a>
+    <p class="name">Jacky<br/> Alciné</p>
+    <p class="role">Making the IndieWeb for All</p>
+  </div>
+
+</div>
+
+
+
+
+<h3>Related Events</h3>
+
+<p>There's a lot happening the week of IndieWeb Summit! Here are some related events. These events have their own registration process and community guidelines so please register on their respective websites!</p>
+
+<div class="related-event">
+  <h4>Tuesday, June 25: Donut.js</h4>
+  <p><b><a href="https://donutjs.club/">Donut.js</a></b> is a monthly meet-up in Portland, OR with a handful of wonderful talks on tech, creativity, community, and the places they come together.</p>
+  <p><a href="https://donutjs.club/" class="register-btn">Register Here</a> ($10 or free)</p>
+</div>
+
+<div class="related-event">
+  <h4>Wednesday, June 26: Homebrew Website Club</h4>
+  <p><b><a href="https://indieweb.org/events/2019-06-26-homebrew-website-club#Portland">Homebrew Website Club</a></b> is a meetup of people passionate about or interested in creating, improving, building, designing their own website.</p>
+  <p><a href="https://indieweb.org/events/2019-06-26-homebrew-website-club#Portland" class="register-btn">RSVP Here</a> (free, or just show up!)</p>
+</div>
+
+<div class="related-event">
+  <h4>Thursday, June 27: Hack the Dot</h4>
+  <p><b><a href="https://www.eventbrite.com/e/hack-the-dot-alchemy-code-lab-tickets-62233446915">Hack the Dot</a></b> is a two-hour hackathon where coding school students, junior developers, experienced developers, non developers, marketers, designers, and those with little or no computer programming skill come together to build ideas around a single domain name.</p>
+  <p><a href="https://www.eventbrite.com/e/hack-the-dot-alchemy-code-lab-tickets-62233446915" class="register-btn">Register Here</a> (free)</p>
+</div>
+
+<div class="related-event">
+  <h4>Saturday, June 29: Dat Night</h4>
+  <p><b><a href="https://datnight.org/">Dat Night</a></b> is for people excited
+  about the future of the internet, whether it's decentralized,
+  distributed, peer to peer, federated, or all of the above. Come out
+  for snacks, drinks, and friends!</p>
+  <p><a href="https://datnight.org/" class="register-btn">Register Here</a> ($5 or free)</p>
+</div>
+
+<style>
+.related-event {
+  margin-top: 3em;
+}
+.register-btn {
+  background: #4183c4;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+</style>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment orange-bkg" id="social-media-section">
+    <div class="ui text container">
+      <div style="font-size: 2em; text-align: center;" class="carrot-white">
+        #indiewebcamp
+      </div>
+      <div style="font-size: 4em; text-align: center;" class="social-media-icons">
+        <a href="https://indieweb.org"><i class="ui attach icon"></i></a>
+        <a href="https://twitter.com/indiewebcamp"><i class="ui twitter icon"></i></a>
+        <a href="https://www.facebook.com/indiewebcamp/"><i class="ui facebook icon"></i></a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment nopadding" style="border-bottom: 0;" id="location">
+    <div id="map"></div>
+  </div>
+
+
+  <div class="ui vertical stripe segment" id="travel-assistance">
+    <div class="ui text container">
+      <h3 class="ui header">Travel Assistance</h3>
+      <div style="border: 1px ##f4b058 solid; background: #ffd9a8; border-radius: 8px; padding: 12px; margin-bottom: 2em;">
+	Travel assistance applications are now closed, and all applicants have been notified. Thanks to everyone who submitted an application! Please see our <a href="https://indieweb.org/2019#Remote_Participation">remote particiation</a> options if you are not able to attend in person.
+</div>
+
+<p>The IndieWeb community is building the foundation of a web controlled by individuals for themselves. It's crucial to have independent web creators from all backgrounds at IndieWeb Summit to have a rich discussion and build cool things.</p>
+
+<p>If you are a member of a group that is typically underrepresented (e.g. if you are not hetero, white, cis and male), and otherwise could not afford to travel to IndieWeb Summit on your own, generous donations from sponsors and other IndieWeb Summit attendees are able to be put towards a fund to assist individuals from underrepresented backgrounds with travel, lodging, and/or childcare costs for the Indieweb Summit in Portland.</p>
+
+<p>If you think that you could benefit from this fund, please <a href="https://goo.gl/forms/jrqs8fIFhGUjYhGg2">apply here</a>. You needn't be an IndieWeb expert or master hacker, just an excited participant willing to share and learn.</p>
+
+<p class="smaller">If you would like to contribute to this fund so that we can provide assistance to more individuals from a diverse background, please contact <a href="mailto:aaron@parecki.com">Aaron Parecki</a>.</p>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment" id="sponsors">
+    <div class="ui text container">
+      <h3 class="ui header">Sponsors</h3>
+      <p>Special thanks to our sponsors who make it possible to provide food and space for the IndieWeb Summit</p>
+
+<ul>
+
+  <li>
+    <span class="logo">
+      <a href="https://opencollective.com/indieweb"><img src="https://indieweb.org/sponsor-logos/full/opencollective-logo.svg" style="width: 70px;"></a>
+    </span>
+    <span class="description">Thanks to our backers on <a href="https://opencollective.com/indieweb">Open Collective</a> for their continued support!</span>
+  </li>
+
+  <li>
+    <span class="logo">
+      <a href="https://mozilla.org"><img src="https://indieweb.org/sponsor-logos/full/mozilla-logo.png" style="width: 130px;"></a>
+    </span>
+    <span class="description"><a href="https://mozilla.org">Mozilla</a> is a non-profit organization helping to keep the Internet healthy, open and accessible to all.</span>
+  </li>
+
+  <li>
+    <span class="logo">
+      <a href="https://developer.okta.com/"><img src="https://indieweb.org/sponsor-logos/full/okta-logo.svg" style="width: 120px;"></a>
+    </span>
+    <span class="description"><a href="https://developer.okta.com">Okta</a> provides an API that seamlessly handles user registration and multi-factor authentication for your applications.</span>
+  </li>
+
+  <li>
+    <span class="logo">
+      <a href="https://name.com/"><img src="/assets/namelogo.png" style="width: 140px;"></a>
+    </span>
+    <span class="description"><a href="https://indieweb.org/Name.com">Name.com</a> provides domain names, web hosting, and super easy websites. Unicorns and rainbows come standard with our customer support.</span>
+  </li>
+
+  <!--
+  <li>
+    <span class="logo">
+      <a href="https://godaddy.com/"><img src="https://indieweb.org/sponsor-logos/full/godaddy-logo.png" style="width: 140px;"></a>
+    </span>
+    <span class="description"><a href="https://indieweb.org/GoDaddy">GoDaddy</a> is a domain registrar and hosting company that supports the IndieWeb principles.</span>
+  </li>
+
+  <li>
+    <span class="logo">
+      <a href="https://brid.gy/"><img src="https://indieweb.org/sponsor-logos/full/bridgy-logo.png" style="width: 140px;"></a>
+    </span>
+    <span class="description"><a href="http://brid.gy/">Bridgy</a> is an open source project and proxy that implements backfeed as a service. Bridgy sends webmentions for comments, likes, etc. on Facebook, Twitter, Google+, and Instagram.</span>
+  </li>
+  -->
+
+</ul>
+
+
+<h4 class="ui header">How to Sponsor</h4>
+<p>We would be thrilled to list you as a sponsor! See our sponsorship prospectus for details, or <a href="https://opencollective.com/indieweb">become a monthly supporter</a>.</p>
+<a class="ui button" href="https://indieweb.org/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Download Sponsorship Prospectus (PDF)</a>
+
+    </div>
+  </div>
+
+  <div class="ui inverted vertical footer segment gold-bkg">
+    <div class="ui container">
+      <p>IndieWeb Summit &bull; June 29-30, 2019 &bull; Portland, Oregon</p>
+      <ul>
+        <li><a href="https://indieweb.org/">IndieWebCamp Home Page</a></li>
+        <li><a href="https://indieweb.org/code-of-conduct">IndieWeb Code of Conduct</a></li>
+        <li><a href="https://indieweb.org/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Sponsorship Prospectus</a> (PDF)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+var map = L.map('map', {
+  scrollWheelZoom: false,
+  center: [45.523459, -122.682703],
+  zoom: 13
+});
+
+var layer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+});
+map.addLayer(layer);
+
+var marker = L.marker([45.523459, -122.682703]).addTo(map);
+marker.bindPopup("<b>Mozilla Portland</b><br/>1120 NW Couch St. #320<br/>Portland, Oregon").openPopup();
+
+var marker2 = L.marker([45.521450, -122.672375]).addTo(map);
+marker2.bindPopup("<b>Pine Street Market</b><br/>126 SW 2nd Ave.<br/>Portland, Oregon");
+
+$(function(){
+  $(".popup").popup();
+});
+
+</script>
+</body>
+</html>

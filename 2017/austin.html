@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+  <title>IndieWebCamp Austin 2017 - Austin, Texas</title>
+
+
+  <link rel="stylesheet" type="text/css" href="/semantic/semantic.min.css">
+  <link rel="stylesheet" type="text/css" href="/assets/icomoon/style.css">
+  <link rel="stylesheet" type="text/css" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/leaflet/leaflet.css" />
+  <script src="/assets/jquery-2.2.0.min.js"></script>
+  <script src="/semantic/semantic.min.js"></script>
+  <script src="/assets/leaflet/leaflet.js"></script>
+
+  <meta property="og:url" content="https://2017.indieweb.org/austin">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IndieWebCamp Austin - December 9-10, 2017 - Austin, Texas">
+  <meta property="og:description" content="IndieWebCamp Austin 2017 is a gathering for independent web creators of all kinds, from graphic artists, to designers, UX engineers, coders, hackers, to share ideas, actively work on creating for their own personal websites, and build upon each others creations.">
+  <meta property="og:image" content="https://2017.indieweb.org/assets/2014-indieweb-movement.jpg">
+
+  <script>
+  $(document)
+    .ready(function() {
+
+      // fix menu when passed
+      $('.masthead')
+        .visibility({
+          once: false,
+          onBottomPassed: function() {
+            $('.fixed.menu').transition('fade in');
+          },
+          onBottomPassedReverse: function() {
+            $('.fixed.menu').transition('fade out');
+          }
+        })
+      ;
+
+      // create sidebar and attach to menu open
+      $('.ui.sidebar')
+        .sidebar('attach events', '.toc.item')
+      ;
+
+    })
+  ;
+  </script>
+</head>
+<body class="h-event">
+
+<!-- Following Menu -->
+<div class="ui large top fixed hidden menu">
+  <div class="ui container">
+        <a class="active item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+<!--     
+    <div class="right menu">
+      <div class="item">
+        <a class="ui primary button">Sign Up</a>
+      </div>
+    </div>
+ -->
+  </div>
+</div>
+
+<!-- Sidebar Menu -->
+<div class="ui vertical inverted sidebar menu">
+      <a class="active item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+</div>
+
+
+<!-- Page Contents -->
+<div class="pusher">
+  <div class="ui inverted vertical masthead center aligned segment gold-bkg">
+
+    <div class="ui container">
+      <div class="ui large secondary inverted pointing menu">
+        <a class="toc item">
+          <i class="sidebar icon"></i>
+        </a>
+            <a class="active item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+      </div>
+    </div>
+
+    <div class="ui text container event-header">
+
+      <h1 class="ui inverted header p-name">
+        IndieWebCamp Austin      </h1>
+
+      <h2>December 9-10, 2017</h2>
+      <h2>Austin, Texas</h2>
+
+
+      <p class="summary p-summary">IndieWebCamp Austin 2017 is a gathering for independent web creators of all kinds, from graphic artists, to designers, UX engineers, coders, hackers, to share ideas, actively work on creating for their own personal websites, and build upon each others creations.</p>
+
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment" id="register">
+    <div class="ui text container">
+      <h3 class="ui header">Register</h3>
+      Please <a href="https://www.eventbrite.com/e/indiewebcamp-austin-2017-tickets-39918084064">register on EventBrite</a>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment" id="rsvps">
+    <div class="ui text container">
+      <h3 class="ui header">Indie RSVPs</h3>
+
+      <p>See <a href="https://indieweb.org/RSVP">indieweb.org/RSVP</a> for instructions on how to create an RSVP post. Once you've created the RSVP post which links to this page, send a Webmention and you'll appear below!</p>
+
+      <div class="rsvps">
+  <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://aaronparecki.com/">
+            <img src="/img/austin/050558b927f5cdfc8ac220d44d5ad3c3.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://aaronparecki.com/">
+           Aaron Parecki          </a>
+              </div>
+      <div class="permalink"><a href="https://aaronparecki.com/2017/11/19/4/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://manton.org/">
+            <img src="/img/austin/ab8c41de44b40a87b7073f20f962c672.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://manton.org/">
+           Manton Reece          </a>
+              </div>
+      <div class="permalink"><a href="http://www.manton.org/rsvp-indiewebcamp-2017">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://herestomwiththeweather.com/">
+            <img src="/img/austin/77a15a24c45fea06cad1f0b27b0859ea.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://herestomwiththeweather.com/">
+           Tom Brown          </a>
+              </div>
+      <div class="permalink"><a href="https://herestomwiththeweather.com/2017/11/19/indiewebcamp-austin/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://gregorlove.com/">
+            <img src="/img/austin/9ed5eab30b84adf00f7aa4e8c5ef2c32.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://gregorlove.com/">
+           gRegor Morrill          </a>
+              </div>
+      <div class="permalink"><a href="https://gregorlove.com/2017/11/im-remote-attending-indiewebcamp-austin/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="http://tantek.com/">
+            <img src="/img/austin/3b5d88d78b1a0db221a20bda86ad4daf.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="http://tantek.com/">
+           Tantek Çelik          </a>
+              </div>
+      <div class="permalink"><a href="http://tantek.com/2017/342/t3/indiewebcamp-austin-own-website">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="http://jeremytanner.com">
+            <img src="/img/austin/46ef0b645a6e351a5d928730fdc9a4b1.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="http://jeremytanner.com">
+           penguin          </a>
+              </div>
+      <div class="permalink"><a href="http://jeremytanner.com/austin-rsvp.html">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+              <img src="/assets/no-photo.png" width="48" class="photo">
+          </div>
+    <div class="profile-info">
+      <div>
+                  <a href="http://weblogsky.com">
+           Jon Lebkowsky          </a>
+              </div>
+      <div class="permalink"><a href="http://weblogsky.com/2017/12/04/indiewebcamp-austin-december-9-10-2017-austin-texas/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="http://boffosocko.com/author/chrisaldrich/">
+            <img src="/img/austin/f143da5d1215a7381193244d3d1424de.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="http://boffosocko.com/author/chrisaldrich/">
+           Chris Aldrich          </a>
+              </div>
+      <div class="permalink"><a href="http://boffosocko.com/2017/11/19/rsvp-yes-to-remote-attend-indiewebcamp-austin-2017/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://martymcgui.re/">
+            <img src="/img/austin/a6f627e0ae2c199d68181002b9fb0069.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://martymcgui.re/">
+           Marty McGuire          </a>
+              </div>
+      <div class="permalink"><a href="https://martymcgui.re/2017/11/19/141454/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://david.shanske.com/">
+            <img src="/img/austin/edf662297f7e9451a27296a853e093ae.png" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://david.shanske.com/">
+           David Shanske          </a>
+              </div>
+      <div class="permalink"><a href="https://david.shanske.com/2017/11/20/indiewebcamp-austin-december-9-10-2017-austin-texas/">permalink</a></div>
+    </div>
+  </div>
+  </div>
+<div style="clear:both;"></div>
+
+      <!--
+      <h3 class="ui header">Tickets</h3>
+
+      <p>The people below registered for a ticket through the registration system.</p>
+      <div class="rsvps">
+
+  
+</div>
+<div style="clear:both;"></div>
+      -->
+
+    </div>
+  </div>
+
+
+
+  <div class="ui vertical stripe segment" id="schedule">
+    <div class="ui text container">
+      <h3 class="ui header">Schedule</h3>
+      <p>
+  <i class="calendar icon"></i> <time class="dt-start" datetime="2017-12-09">December 9</time>-<time class="dt-end" datetime="2017-12-10">10</time>, 2017<br>
+  <i class="marker icon"></i> <span class="h-card p-location"><span class="p-name">Capital Factory</span>, <span class="p-street-address">701 Brazos Street</span>, <span class="p-locality">Austin</span>, <span class="p-region">Texas</span></span>
+</p>
+
+<div class="schedule-grid">
+  <div class="day">
+    <div class="header orange-bkg">
+      Saturday, December 9<br>
+      <span class="featured">Keynotes &amp; Discussions</span>
+    </div>
+    <div class="summary">
+      Day 1 starts with introductions, demos, and IndieWeb building blocks, then BarCamp-style brainstorming and discussion sessions.
+    </div>
+    <div class="details">
+      <ul>
+        <li><span class="time">09:00</span> Doors open, badges, coffee, and breakfast!</li>
+        <li><span class="time">09:30</span> Introductions and demos</li>
+        <li><span class="time">10:30</span> Building blocks</li>
+        <li><span class="time">11:30</span> Session scheduling</li>
+        <li><span class="time">12:00</span> Group photo &amp; Lunch</li>
+        <li><span class="time">13:00</span> 45-minute Sessions </li>
+        <li><span class="time">16:45</span> Wrap up sessions, break, meetup later for dinner </li>
+        <li><span class="time">17:00</span> EFF Austin holiday party!</li>
+      </ul>
+    </div>    
+  </div>
+  <div class="day">
+    <div class="header red-bkg">
+      Sunday, December 10<br>
+      <span class="featured">Create, Hack, Demo!</span>
+    </div>
+    <div class="summary">
+      Day 2 make things on and for your personal site! Collaborate with others or work on your own to improve at least one thing on your personal site, no matter how small or how epic.
+    </div>
+    <div class="details">
+      <ul>
+        <li><span class="time">09:00</span> Doors open, badges, coffee, and breakfast!</li>
+        <li><span class="time">09:30</span> Day 2 kickoff, session scheduling </li>
+        <li><span class="time">10:30</span> Creating sessions</li>
+        <li><span class="time">12:00</span> Group photo &amp; lunch</li>
+        <li><span class="time">13:00</span> Creating sessions continue</li>
+        <li><span class="time">16:00</span> Demos</li>
+        <li><span class="time">17:00</span> Camp closed! </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<br>
+<p>Schedule is subject to change. View the <a href="https://indieweb.org/2017/Austin">full schedule</a> on the IndieWeb wiki for the latest updates.</p>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment orange-bkg" id="social-media-section">
+    <div class="ui text container">
+      <div style="font-size: 2em; text-align: center;" class="carrot-white">
+        #indiewebcamp
+      </div>
+      <div style="font-size: 4em; text-align: center;" class="social-media-icons">
+        <a href="https://indieweb.org"><i class="ui attach icon"></i></a>
+        <a href="https://twitter.com/indiewebcamp"><i class="ui twitter icon"></i></a>
+        <a href="https://www.facebook.com/indiewebcamp/"><i class="ui facebook icon"></i></a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment nopadding" style="border-bottom: 0;" id="location">
+    <div id="map"></div>
+  </div>
+
+
+  <!--
+  <div class="ui vertical stripe segment" id="travel-assistance">
+    <div class="ui text container">
+      <h3 class="ui header">Travel Assistance</h3>
+          </div>
+  </div>
+  -->
+
+
+  <div class="ui vertical stripe segment" id="sponsors">
+    <div class="ui text container">
+      <h3 class="ui header">Sponsors</h3>
+      <p>Special thanks to our sponsors who make it possible to provide food and space for IndieWebCamp Austin</p>
+
+<ul>
+  <li>
+    <span class="logo">
+      <a href="https://www.dreamhost.com/r.cgi?426455"><img src="https://indieweb.org/sponsor-logos/full/dreamhost-logo.png" style="width:200px;"></a>
+    </span>
+  </li>
+  <li>
+    <span class="logo">
+      <a href="http://polycotassociates.com/"><img src="https://indieweb.org/sponsor-logos/full/polycot-logo.png" style="width:140px;"></a>
+    </span>
+  </li>
+  <li>
+    <span class="logo">SuperBorrowNet</span>
+  </li>
+  <li>
+    <span class="logo">
+      <a href="https://micro.blog/"><img src="https://indieweb.org/sponsor-logos/full/microblog-logo.png" style="width:180px;"></a>
+    </span>
+  </li>
+</ul>
+
+
+<h4 class="ui header">How to Sponsor</h4>
+<p>We would be thrilled to list you as a sponsor! See our sponsorship prospectus for details, or <a href="https://opencollective.com/indieweb">become a monthly supporter</a>.</p>
+<a class="ui button" href="https://indieweb.org/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Download Sponsorship Prospectus (PDF)</a>
+
+    </div>
+  </div>
+
+
+
+  <div class="ui inverted vertical footer segment gold-bkg">
+    <div class="ui container">
+      <p>IndieWebCamp Austin &bull; December 9-10, 2017 &bull; Austin, Texas</p>
+      <ul>
+        <li><a href="https://indieweb.org/">IndieWebCamp Home Page</a></li>
+        <li><a href="https://indieweb.org/code-of-conduct">Code of Conduct</a></li>
+        <li><a href="https://indieweb.org/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Sponsorship Prospectus</a> (PDF)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+var map = L.map('map', {
+  scrollWheelZoom: false,
+  center: [30.268821, -97.740726],
+  zoom: 13
+});
+
+var layer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+});
+map.addLayer(layer);
+
+var marker = L.marker([30.268821, -97.740726]).addTo(map);
+marker.bindPopup("<b>Capital Factory</b><br>701 Brazos St<br>Austin, Texas").openPopup();
+
+// var marker2 = L.marker([45.526159, -122.675330]).addTo(map);
+// marker2.bindPopup("<b>Pints</b><br>412 NW 5th Ave.<br>Portland, Oregon");
+
+// $(function(){
+//   $(".popup").popup();
+// });
+
+</script>
+</body>
+</html>

@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+  <title>IndieWebCamp West 2020 - Online only</title>
+
+
+  <link rel="stylesheet" type="text/css" href="/semantic/semantic.min.css">
+  <link rel="stylesheet" type="text/css" href="/assets/icomoon/style.css">
+  <link rel="stylesheet" type="text/css" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/leaflet/leaflet.css" />
+  <script src="/assets/jquery-2.2.0.min.js"></script>
+  <script src="/semantic/semantic.min.js"></script>
+  <script src="/assets/leaflet/leaflet.js"></script>
+
+  <meta property="og:url" content="https://2020.indieweb.org/west">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IndieWebCamp West - Jun 27-28, 2020 - Online only">
+  <meta property="og:description" content="IndieWebCamp West 2020 is an online gathering for independent web creators of all kinds, from graphic artists, to designers, UX engineers, coders, hackers, to share ideas, actively work on creating for their own personal websites, and build upon each others creations.">
+
+  <script>
+  $(document)
+    .ready(function() {
+
+      // fix menu when passed
+      $('.masthead')
+        .visibility({
+          once: false,
+          onBottomPassed: function() {
+            $('.fixed.menu').transition('fade in');
+          },
+          onBottomPassedReverse: function() {
+            $('.fixed.menu').transition('fade out');
+          }
+        })
+      ;
+
+      // create sidebar and attach to menu open
+      $('.ui.sidebar')
+        .sidebar('attach events', '.toc.item')
+      ;
+
+    })
+  ;
+  </script>
+</head>
+<body class="h-event">
+
+<!-- Following Menu -->
+<div class="ui large top fixed hidden menu">
+  <div class="ui container">
+        <a class="item" href="#about">About</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#add-info">Additional Information</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+<!--
+    <div class="right menu">
+      <div class="item">
+        <a class="ui primary button">Sign Up</a>
+      </div>
+    </div>
+ -->
+  </div>
+</div>
+
+<!-- Sidebar Menu -->
+<div class="ui vertical inverted sidebar menu">
+      <a class="item" href="#about">About</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#add-info">Additional Information</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+</div>
+
+
+<!-- Page Contents -->
+<div class="pusher">
+  <div class="ui inverted vertical masthead center aligned segment gold-bkg">
+
+    <div class="ui container">
+      <div class="ui large secondary inverted pointing menu">
+        <a class="toc item">
+          <i class="sidebar icon"></i>
+        </a>
+            <a class="item" href="#about">About</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#add-info">Additional Information</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+      </div>
+    </div>
+
+    <div class="ui text container event-header">
+
+      <h1 class="ui inverted header p-name">
+        IndieWebCamp West      </h1>
+
+      <h2>Jun 27-28, 2020</h2>
+
+      <div class="alert">
+        <h2>Online only</h2>
+        <p>IndieWebcamp West is 100% online during Pacific Daylight Time hours on the 27th and 28th June 2020.</p>
+      </div>
+      <p class="summary p-summary">IndieWebCamp West 2020 is an online gathering for independent web creators of all kinds, from graphic artists, to designers, UX engineers, coders, hackers, to share ideas, actively work on creating for their own personal websites, and build upon each others creations.</p>
+
+    </div>
+
+  </div>
+
+
+
+  <div class="ui vertical stripe segment" id="rsvps">
+    <div class="ui text container">
+
+      <h3 class="ui header" id="registrations-rsvps">Registrations</h3><div class="rsvps">          <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://billyclasstime.com">                <img src="https://2020.indieweb.org/img/west/6c095f448d8aae52d37f8e0f8be53a19.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://billyclasstime.com" class="p-name u-url">                  Billy                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://github.com/JosephLing">                <img src="https://2020.indieweb.org/img/west/f7c5c06a7713a1fce56ac91b59581b42.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://github.com/JosephLing" class="p-name u-url">                  Joe Ling                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://patdryburgh.com">                <img src="https://2020.indieweb.org/img/west/a12444c78be8f3ea5a4a31d5c7981907.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://patdryburgh.com" class="p-name u-url">                  Pat Dryburgh                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://www.maxwelljoslyn.com">                <img src="https://2020.indieweb.org/img/west/5863579a698454cc609979db93e2dbce.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://www.maxwelljoslyn.com" class="p-name u-url">                  Maxwell Joslyn                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/c694dea7643e345e88ab32fc34ca9f4b.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Sirani Alice McNeill                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://fluent-works.com">                <img src="https://2020.indieweb.org/img/west/02c5ce4be567125fdf969ac7841306d2.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://fluent-works.com" class="p-name u-url">                  CV Leong                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/df6c2ea4a4dab1b665858a416defc901.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Kai Carver                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/41fbd528559fd35263ef67ed00f44939.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Avtar Grewal                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://mjordan.codes">                <img src="https://2020.indieweb.org/img/west/33546cd3ab862e920471f4dfca317112.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://mjordan.codes" class="p-name u-url">                  Jordan Brady                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://paulopinto.org">                <img src="https://2020.indieweb.org/img/west/c8761e0b023124b34b08334aa30c8494.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://paulopinto.org" class="p-name u-url">                  Paulo Pinto                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/566d884b2a3bc795b8c9cde0572bf441.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Chao Lam                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://tannerdolby.netlify.app">                <img src="https://2020.indieweb.org/img/west/62cc4c25c0f684f4c48785b00e628cfb.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://tannerdolby.netlify.app" class="p-name u-url">                  Tanner Dolby                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://renzomayer.dev">                <img src="https://2020.indieweb.org/img/west/a77931227c4c1e7b3b44dd62cea53091.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://renzomayer.dev" class="p-name u-url">                  Renzo Mayer                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/a541fb9341b0929f0454e112cd854ed0.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Oliver Barnwell                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/c35c746a1b8ca0bacae38b49ff454559.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Michael Khor                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/115a60cdfc9a52c98f1cc75b62b4cf0b.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Raul Loureiro                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/b6e52c0dc7177cc3831b490144af4bae.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Río Beltrán                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://Graphic-interaction.com">                <img src="https://2020.indieweb.org/img/west/c113876957fd9d35d1388035dc06e1f5.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://Graphic-interaction.com" class="p-name u-url">                  Anthony Carton                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://georgenance.com">                <img src="https://2020.indieweb.org/img/west/03119351227882be6f7543bb23dcd3e0.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://georgenance.com" class="p-name u-url">                  George Nance                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://davidized.com/">                <img src="https://2020.indieweb.org/img/west/e9219fb1e6914b3bdfac5d6fbfa2d951.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://davidized.com/" class="p-name u-url">                  David Williamson                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://ohhelloana.blog">                <img src="https://2020.indieweb.org/img/west/7967b0cadf0584ea85dcc1bc339dd565.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://ohhelloana.blog" class="p-name u-url">                  Ana Rodrigues                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://romanvesely.com">                <img src="https://2020.indieweb.org/img/west/3ce01eea6518c6ff51e5eead1ccca594.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://romanvesely.com" class="p-name u-url">                  Roman Vesely                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://kongaloosh.com">                <img src="https://2020.indieweb.org/img/west/b3337bc5e5aa7309d1124fff1a7525b4.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://kongaloosh.com" class="p-name u-url">                  Alex Kearney                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://cassie.codes">                <img src="https://2020.indieweb.org/img/west/8d54cecc4c66e088c9c52d90859bbabc.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://cassie.codes" class="p-name u-url">                  Cassie Evans                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://heysupratim.com">                <img src="https://2020.indieweb.org/img/west/7005dd03549168d279d702bc3bf3c658.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://heysupratim.com" class="p-name u-url">                  Supratim Chakraborty                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://www.jdmlabs.com/">                <img src="https://2020.indieweb.org/img/west/5acded8264529079787c836eb418ee8c.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://www.jdmlabs.com/" class="p-name u-url">                  Jason Moss                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/ab1d4ae2dbecacd286e40b61179a7511.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Naira Gezhoyan                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://bkardell.com">                <img src="https://2020.indieweb.org/img/west/aaeec86189a7ff12be350bceca0d95b3.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://bkardell.com" class="p-name u-url">                  Brian M Kardell                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://brawrdon.com">                <img src="https://2020.indieweb.org/img/west/9cb3dd6eb5afd55dd171889456122af6.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://brawrdon.com" class="p-name u-url">                  Brandon Okeke                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://jacky.wtf">                <img src="https://2020.indieweb.org/img/west/4abe121cada34b52a2d7f2935ae1a3a6.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://jacky.wtf" class="p-name u-url">                  Jacky Alcine                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://benjaminturner.me">                <img src="https://2020.indieweb.org/img/west/e4d387e0a85b471b5fe553d53f1d844b.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://benjaminturner.me" class="p-name u-url">                  Benjamin Turner                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://vandenmar.com">                <img src="https://2020.indieweb.org/img/west/79eb1c0f3544587bcc227841fd0433fb.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://vandenmar.com" class="p-name u-url">                  Zsolt Mar                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://jerliyah.dev">                <img src="https://2020.indieweb.org/img/west/4ed7d71cf7eefc4ffa891ad67b41a26d.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://jerliyah.dev" class="p-name u-url">                  Jerliyah Craig                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/fd27cc4d6033b469d0f72476fde5b47d.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Janet Swatscheno                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://Andigalpern.com">                <img src="https://2020.indieweb.org/img/west/c82c6e3e77c73f35003c5f2d28927bfb.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://Andigalpern.com" class="p-name u-url">                  Andi Galpern                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://jmac.org">                <img src="https://2020.indieweb.org/img/west/6cf63d35f6afc73befa5c4dfa4530f57.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://jmac.org" class="p-name u-url">                  Jason McIntosh                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/a1183b68183346b7a4d976a4015b56e9.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Maria Jackson                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://gyori.me">                <img src="https://2020.indieweb.org/img/west/c4e2861eed7a41ab9945f488017b06f7.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://gyori.me" class="p-name u-url">                  Kevin Gyori                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/0ff9d43db9606079069456737467db9e.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Manish K                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/e3bdb475309371501559e52b4e6dcc88.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Sergey Ponomarev                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/5893772147c28819224d4b041fa10558.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  alejandro garcia luna                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/25fb6838b36d402cc447b1c10d49532c.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Ana Rita Martins                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/06d81c322f562d32d13a2460cbfa19ba.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Prakash Choudhary                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://gregorlove.com/">                <img src="https://2020.indieweb.org/img/west/aca81ab5bf69a4626c91edc811cea208.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://gregorlove.com/" class="p-name u-url">                  Gregor Morrill                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://rosemarywallace.com">                <img src="https://2020.indieweb.org/img/west/fbfcf84f119b53fbdace25b7b2f14916.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://rosemarywallace.com" class="p-name u-url">                  Rosemary Wallace                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://jgregorymcverry.com">                <img src="https://2020.indieweb.org/img/west/4b384615cd720bf8fa7ba8f8c1177649.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://jgregorymcverry.com" class="p-name u-url">                  Greg McVerry                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/9870360cbb786aa6ca546fd7ac4ac69e.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Sergio Sotelo                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2020.indieweb.org/img/west/d80e20059076f225a954af12e4bb7952.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Tim Andes                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://petermolnar.net">                <img src="https://2020.indieweb.org/img/west/e1960409a02bf4987e1f4d8eac1bdb94.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://petermolnar.net" class="p-name u-url">                  Peter Molnar                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://chaitanya.page/">                <img src="https://2020.indieweb.org/img/west/288146e204bb45227dec507ccf7b5cb4.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://chaitanya.page/" class="p-name u-url">                  Chaitanya                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://Brianryer.com">                <img src="https://2020.indieweb.org/img/west/6ee7a50752cc8e2038d8e2fdd2b280ac.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://Brianryer.com" class="p-name u-url">                  Brian Ryer                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://maripfeiffer.com">                <img src="https://2020.indieweb.org/img/west/c40230eae6ef707953ee0fe7ead14e4a.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://maripfeiffer.com" class="p-name u-url">                  Mari Pfeiffer                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://micro.maiquemadeira.com">                <img src="https://2020.indieweb.org/img/west/aae481aac1da6541769bd03afd6b35e9.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://micro.maiquemadeira.com" class="p-name u-url">                  maique madeira                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://beesbuzz.biz/">                <img src="https://2020.indieweb.org/img/west/55ee19d0dd775596dbca5ba1cd92d6ad.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://beesbuzz.biz/" class="p-name u-url">                  fluffy                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://snarfed.org/">                <img src="https://2020.indieweb.org/img/west/9231c5d2e39575496f8cf448660b44a2.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://snarfed.org/" class="p-name u-url">                  Ryan Barrett                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://scottgruber.me">                <img src="https://2020.indieweb.org/img/west/85cb787b197ac0669fdd45b5bdb4ba87.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://scottgruber.me" class="p-name u-url">                  Scott Gruber                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://manton.org/">                <img src="https://2020.indieweb.org/img/west/d848ac9a3c64d1b73563895892cb2819.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://manton.org/" class="p-name u-url">                  Manton Reece                </a>              </div>
+            </div>
+          </div>
+          <div class="rsvp">
+        <div class="profile-info">
+          and 25 private registrations
+        </div>
+      </div></div><div style="clear:both;"></div>
+      <h3 class="ui header" id="indie-rsvps">Indie RSVPs</h3>
+
+      <p>See <a href="https://indieweb.org/RSVP">indieweb.org/RSVP</a> for instructions on how to create an RSVP post. Once you've created the RSVP post which links to this page, send a Webmention and you'll appear below!</p>
+
+      <div class="rsvps">
+  <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://aaronparecki.com/"><img src="/img/west/244c9a86c3d906fb90013bc1b0319a32.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://aaronparecki.com/" class="p-name u-url">Aaron Parecki</a>
+      </div>
+      <div class="permalink"><a href="https://aaronparecki.com/2020/06/20/4/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://tantek.com/"><img src="/img/west/6dc8367195a1e59b5f137d9728bd9a3b.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://tantek.com/" class="p-name u-url">Tantek Çelik</a>
+      </div>
+      <div class="permalink"><a href="https://tantek.com/2020/176/t4/indiewebcamp-west">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://martymcgui.re/"><img src="/img/west/b1821f56b21a78e1a5805e9ac72ad4e1.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://martymcgui.re/" class="p-name u-url">Marty McGuire</a>
+      </div>
+      <div class="permalink"><a href="https://martymcgui.re/2020/06/24/230202/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://david.shanske.com/"><img src="/img/west/5e7db2a26b2a022d71469a7c357293fe.png" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://david.shanske.com/" class="p-name u-url">David Shanske</a>
+      </div>
+      <div class="permalink"><a href="https://david.shanske.com/2020/06/24/3404/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://douno.net/author/bouba/"><img src="/img/west/28db898371de75ebf33f5ed9aa814291.png" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://douno.net/author/bouba/" class="p-name u-url">Aboubacar Douno</a>
+      </div>
+      <div class="permalink"><a href="https://douno.net/2020/06/25/5292/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://boffosocko.com/"><img src="/img/west/620eef6a69aceb2ebd410bb16a997103.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://boffosocko.com/" class="p-name u-url">Chris Aldrich</a>
+      </div>
+      <div class="permalink"><a href="https://boffosocko.com/2020/05/30/rsvp-to-indiewebcamp-west-2020/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://www.disquisitioner.com/"><img src="/img/west/2369c8e4ebfb55e54175de99ead55130.png" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://www.disquisitioner.com/" class="p-name u-url">David Bryant</a>
+      </div>
+      <div class="permalink"><a href="https://www.disquisitioner.com/posts/2020/post-rsvp-iwcwest2020/">permalink</a></div>
+    </div>
+  </div>
+  </div>
+<div style="clear:both;"></div>
+
+    </div>
+  </div>
+
+
+
+  <div class="ui vertical stripe segment" id="schedule">
+    <div class="ui text container">
+      <h3 class="ui header">Schedule</h3>
+      <p>
+  <i class="calendar icon"></i> <time class="dt-start" datetime="2020-06-27">June 27</time>-<time class="dt-end" datetime="2020-06-28">28</time>, 2020<br/>
+</p>
+
+<div class="schedule-grid">
+<!--  <div class="day">-->
+<!--    <div class="header gold-bkg">-->
+<!--        Friday, June 26th<br/>-->
+<!--        <span class="featured">Pre-Camp Meetup</span>-->
+<!--    </div>-->
+<!--    <div class="summary">-->
+<!--        The Pre-Camp Meetup is an informal social meetup for IndieWebCamp participants to catch up and get to know each other before the camp. -->
+<!--    </div>-->
+<!--    <div class="details">-->
+<!--        <ul>-->
+<!--            <li><span class="time">19:00</span> <span class="featured">Pre-Camp Meetup!</span></li>-->
+<!--        </ul>-->
+<!--        <span><a href="http://joesquared.com/">Joe Squared</a><br/><span>33 W. North Ave.</span></span>-->
+<!--        <p style="font-size:0.8em; margin-top: 1em;">Joe Squared is in Baltimore's Station North with great pizza, risotto, drink options, and more. Vegan and GF friendly.</p>-->
+<!--        <ul>-->
+<!--            <li><span class="time">21:00</span> <span class="featured">IndieWeb-themed* Comedy Show</span></li>-->
+<!--        </ul>-->
+<!--        <span><a href="http://www.bigimprov.org/">Baltimore Improv Group</a><br/><span>1727 N. Charles St.</span></span>-->
+<!--        <p style="font-size:0.8em; margin-top: 1em;">The Baltimore Improv Group (BIG) is a non-profit for improvisational theatre shows and instruction. Co-organizer Marty will be appearing in the evening's 9PM show.</p>-->
+<!--    </div>-->
+<!--  </div>-->
+  <div class="day">
+    <div class="header orange-bkg">
+      Saturday, June 27<br/>
+      <span class="featured">Learn, Share, Discuss!</span>
+    </div>
+    <div class="summary">
+      Day 1 starts with introductions, demos of personal sites, a review of the IndieWeb community and development building blocks, then BarCamp-style brainstorming and discussion sessions.
+    </div>
+    <div class="details">
+      <ul>
+       <li><span class="time">9:00</span> "Doors" Open: Coffee/Socializing </li>
+       <li><span class="time">9:45</span> Introduction  </li>
+       <li><span class="time">10:00</span> Keynotes </li>
+       <li><span class="time">10:45</span> Intros and Quick Website Demos </li>
+       <li><span class="time">11:30</span> <a href="https://indieweb.org/session_facilitating">Session proposals &amp; scheduling</a></li>
+       <li><span class="time">12:00</span> Group Photo & Topics Over Lunch </li>
+       <li><span class="time">13:00</span> Sessions (45 minutes)</li>
+       <li><span class="time">17:00</span> Day 2 preview</li>
+       <li><span class="time">18:00</span> End of sessions for Day 1 </li>
+      </ul>
+    </div>
+  </div>
+  <div class="day">
+    <div class="header red-bkg">
+      Sunday, June 28<br/>
+      <span class="featured">Create, Hack, Demo!</span>
+    </div>
+    <div class="summary">
+      Day 2 make things on and for your personal site! Collaborate with others or work on your own to improve at least one thing on your personal site, no matter how small or how epic.
+    </div>
+    <div class="details">
+      <ul>
+       <li><span class="time">9:30</span> Doors Open </li>
+       <li><span class="time">10:00</span> Day 2 kick-off / Demos for EU timezones </li>
+       <li><span class="time">10:30</span> Day 2 Group Photo / Hack sessions </li>
+       <li><span class="time">12:30</span> Lunch </li>
+       <li><span class="time">14:00</span> Hack sessions continue </li>
+       <li><span class="time">16:30</span> Demos</li>
+       <li><span class="time">17:45</span> Closing remarks / clean up </li>
+       <li><span class="time">18:00</span> Camp closed</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<p>View the <a href="https://indieweb.org/2020/West/Schedule">full schedule grid</a> on the IndieWeb wiki for the latest updates.</p>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment orange-bkg" id="social-media-section">
+    <div class="ui text container">
+      <div style="font-size: 2em; text-align: center;" class="carrot-white">
+        #indiewebcamp
+      </div>
+      <div style="font-size: 4em; text-align: center;" class="social-media-icons">
+        <a href="https://indieweb.org"><i class="ui attach icon"></i></a>
+        <a href="https://twitter.com/indiewebcamp"><i class="ui twitter icon"></i></a>
+        <a href="https://www.facebook.com/indiewebcamp/"><i class="ui facebook icon"></i></a>
+      </div>
+    </div>
+  </div>
+
+
+  <!--<div class="ui vertical stripe segment nopadding" style="border-bottom: 0;" id="location">
+    <div id="map"></div>
+  </div>-->
+
+
+
+  <div class="ui vertical stripe segment" id="add-info">
+    <div class="ui text container">
+      <h3 class="ui header">Addtional Information</h3>
+      <p>For addtional information please visit 
+  the <a href="https://indieweb.org/2020/West" target="_blank">IndieWebCamp West wiki page</a>.</p>
+    </div>
+  </div>
+
+
+
+  <div class="ui vertical stripe segment" id="sponsors">
+    <div class="ui text container">
+      <h3 class="ui header">Sponsors</h3>
+      <!--<p>Special thanks to our sponsors who make it possible to provide food and space for the IndieWebCamp</p>-->
+
+<ul>
+<!--  <li>
+    <span class="logo">
+      <a href="https://www.digitalharbor.org/"><img src="https://indieweb.org/sponsor-logos/full/digital-harbor-foundation-logo.png" style="width: 130px;"/></a>
+    </span>
+    <span class="description"><a href="https://www.digitalharbor.org/">The Digital Harbor Foundation</a> is dedicated to fostering learning, creativity, productivity, and community through education. In 2013 we transformed a closed-down rec center in Baltimore City into a vibrant Tech Center for youth.</span>
+  </li>-->
+<!--  <li>
+    <span class="logo">
+      <a href="https://micro.blog/"><img src="https://help.micro.blog/assets/images/icons/web/icon.svg" style="width: 90px;"/></a>
+    </span>
+    <span class="description"><a href="https://micro.blog/">Micro.blog</a> is a short-form blogging platform and social network that is independent and ad-free.</span>
+  </li> -->
+<!--  <li>
+    <span class="logo">
+      <a href="https://www.liveoak.net/"><img src="https://indieweb.org/images/a/ab/liveoak_logo.png" style="width: 140px;"/></a>
+    </span>
+    <span class="description"><a href="https://www.liveoak.net/">Liveoak Technologies</a> is the leading cloud-based platform for digital customer interaction. Seamlessly integrate video conferencing, screen-sharing and data/ID capture with forms collaboration and e-signature capabilities.</span>
+  </li> -->
+</ul>
+
+<h4 class="ui header">How to Sponsor</h4>
+<p>We would be thrilled to list you as a sponsor! See our sponsorship prospectus for details, or <a href="https://opencollective.com/indieweb">become a monthly supporter</a>.</p>
+<a class="ui button" href="https://indiewebcamp.com/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Download Sponsorship Prospectus (PDF)</a>
+
+    </div>
+  </div>
+
+
+
+  <div class="ui inverted vertical footer segment gold-bkg">
+    <div class="ui container">
+      <p>IndieWebCamp West &bull; Jun 27-28, 2020 &bull; Online only</p>
+      <ul>
+        <li><a href="https://indieweb.org/2020/West">IndieWebCamp West wiki page</a></li>
+        <li><a href="https://indieweb.org/code-of-conduct">Code of Conduct</a></li>
+        <li><a href="https://indieweb.org/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Sponsorship Prospectus</a> (PDF)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

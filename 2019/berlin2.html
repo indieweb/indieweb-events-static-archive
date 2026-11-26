@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+  <title>IndieWebCamp Berlin2 2019 - Berlin, Germany</title>
+
+
+  <link rel="stylesheet" type="text/css" href="/semantic/semantic.min.css">
+  <link rel="stylesheet" type="text/css" href="/assets/icomoon/style.css">
+  <link rel="stylesheet" type="text/css" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/leaflet/leaflet.css" />
+  <script src="/assets/jquery-3.7.1.min.js"></script>
+  <script src="/semantic/semantic.min.js"></script>
+  <script src="/assets/leaflet/leaflet.js"></script>
+
+  <meta property="og:url" content="https://2019.indieweb.org/berlin2">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IndieWebCamp Berlin2 - November 23–24, 2019 - Berlin, Germany">
+  <meta property="og:description" content="IndieWebCamp Berlin2 is an all-levels BarCamp-like collaboration in Berlin for two days of keynotes, brainstorming, creating, teaching, and helping gain more control over our data and lives online!">
+
+  <script>
+  $(document)
+    .ready(function() {
+
+      // fix menu when passed
+      $('.masthead')
+        .visibility({
+          once: false,
+          onBottomPassed: function() {
+            $('.fixed.menu').transition('fade in');
+          },
+          onBottomPassedReverse: function() {
+            $('.fixed.menu').transition('fade out');
+          }
+        })
+      ;
+
+      // create sidebar and attach to menu open
+      $('.ui.sidebar')
+        .sidebar('attach events', '.toc.item')
+      ;
+
+    })
+  ;
+  </script>
+</head>
+<body class="h-event">
+
+<!-- Following Menu -->
+<div class="ui large top fixed hidden menu">
+  <div class="ui container">
+        <a class="active item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+<!--
+    <div class="right menu">
+      <div class="item">
+        <a class="ui primary button">Sign Up</a>
+      </div>
+    </div>
+ -->
+  </div>
+</div>
+
+<!-- Sidebar Menu -->
+<div class="ui vertical inverted sidebar menu">
+      <a class="active item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+</div>
+
+
+<!-- Page Contents -->
+<div class="pusher">
+  <div class="ui inverted vertical masthead center aligned segment gold-bkg">
+
+    <div class="ui container">
+      <div class="ui large secondary inverted pointing menu">
+        <a class="toc item">
+          <i class="sidebar icon"></i>
+        </a>
+            <a class="active item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+      </div>
+    </div>
+
+    <div class="ui text container event-header">
+
+      <h1 class="ui inverted header p-name">
+        IndieWebCamp Berlin2      </h1>
+
+      <h2>November 23–24, 2019</h2>
+      <h2>Berlin, Germany</h2>
+
+
+      <p class="summary p-summary">IndieWebCamp Berlin2 is an all-levels BarCamp-like collaboration in Berlin for two days of keynotes, brainstorming, creating, teaching, and helping gain more control over our data and lives online!</p>
+
+    </div>
+
+  </div>
+
+<!--
+  <div class="ui vertical stripe segment" id="register">
+    <div class="ui text container">
+      <h3 class="ui header">Register</h3>
+
+    </div>
+  </div>
+-->
+  <div class="ui vertical stripe segment" id="code-of-conduct">
+    <div class="ui text container">
+      <h3 class="ui header">Code of Conduct</h3>
+      <p>All participants are expected to follow the
+        <a href="https://indieweb.org/code-of-conduct">IndieWeb Code of Conduct</a>
+        and the
+        <a href="https://www.mozilla.org/en-US/about/governance/policies/participation/">Mozilla Community Participation Guidelines</a>.
+        We take this seriously, and by attending IndieWeb Summit you agree to do the same.</p>
+      <p>Need help? You can reach the IndieWeb Code of Conduct responders through the email below.
+        Responders will be monitoring this email address throughout the event.</p>
+      <ul>
+        <li><a href="mailto:conduct@2019.indieweb.org">conduct@2019.indieweb.org</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ui vertical stripe segment" id="rsvps">
+    <div class="ui text container">
+      <h3 class="ui header" id="registrations-rsvps">Registrations</h3><div class="rsvps">          <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/berlin2/01c73db8d911ec774cb0497e98c43e73.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Kirsi Trospe                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/berlin2/865f143626b922c133b57b9ccfb53ac6.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Muaaz Saleem                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/berlin2/5ad802c18035bd522938e05e49358b7e.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Hugo Ascher                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://crisal.io">                <img src="https://2019.indieweb.org/img/berlin2/1d91d22a4892f16f744b31fd4286144e.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://crisal.io" class="p-name u-url">                  Emilio Cobos Álvarez                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/berlin2/0187dd93efd717fc1610e93af1a86937.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Elena Hirjoaba                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://wiedi.frubar.net">                <img src="https://2019.indieweb.org/img/berlin2/1840c0d9ffb52447c8fa26a15d36acfd.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://wiedi.frubar.net" class="p-name u-url">                  Sebastian Wiedenroth                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://www.svenknebel.de">                <img src="https://2019.indieweb.org/img/berlin2/d010181fa5abe05f06da2fc73d144c60.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://www.svenknebel.de" class="p-name u-url">                  Sven Knebel                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://matteoguzzo.com">                <img src="https://2019.indieweb.org/img/berlin2/4bf1f676782db9e2d4a32fdd145ab287.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://matteoguzzo.com" class="p-name u-url">                  Matteo Guzzo                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/berlin2/49141703c69e8d0e7c8df9ee177a55cd.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Verica Katic                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/berlin2/c28a183841d06abd1f90e6e364161fe2.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Romy Anaïs Kriesing Garcia                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/berlin2/e9303b758641a6c114950521b8ea61ad.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Sarah Wachs                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/berlin2/556bd4b8d5f37c52d229645b582a331c.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Kirsi Trospe                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/berlin2/b629e2eec1af93ee74592c29a076619d.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Olha Danylchenko                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/berlin2/899a5a3855065c370f1222dd310c82a3.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Alisen Erdogan                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/berlin2/b2f2570f3e7f8ff985c421300b405eb5.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Janine Magayanes                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/berlin2/5dbe01ac366aff3277f1e8d25fa5259e.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Igor Pellegrini                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/berlin2/8441b47586587f151e9126003969ac79.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Johannes Zellner                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://picostitch.com">                <img src="https://2019.indieweb.org/img/berlin2/7e7d82219d9419367f9abb55fd355c95.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://picostitch.com" class="p-name u-url">                  Wolfram Kriesing                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/berlin2/e4c9622f48ea70a84d63f49c361ba0a5.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Teresa Ingram                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://hag.codes">                <img src="https://2019.indieweb.org/img/berlin2/0d2f28067ac221cc32faf62e52ee0afa.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://hag.codes" class="p-name u-url">                  Yulia Startsev                </a>              </div>
+            </div>
+          </div>
+          <div class="rsvp">
+        <div class="profile-info">
+          and 19 private registrations
+        </div>
+      </div></div><div style="clear:both;"></div><h3 class="ui header" id="remote-participants-rsvps">Remote Participants</h3><div class="rsvps">None yet!<div class="rsvp">
+        <div class="profile-info">
+          and 2 private registrations
+        </div>
+      </div></div><div style="clear:both;"></div>
+      <h3 class="ui header">Indie RSVPs</h3>
+
+      <p>See <a href="https://indieweb.org/RSVP">indieweb.org/RSVP</a> for instructions on how to create an RSVP post. Once you've created the RSVP post which links to this page, send a Webmention and you'll appear below!</p>
+
+      <div class="rsvps">
+  <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://rosemaryorchard.com/author/rosemaryjayne/"><img src="/img/berlin2/40aa6cdc87af11495845556e9e0a79d0.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://rosemaryorchard.com/author/rosemaryjayne/" class="p-name u-url">Rosemary Orchard</a>
+      </div>
+      <div class="permalink"><a href="https://rosemaryorchard.com/everything/4706/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://david.shanske.com/"><img src="/img/berlin2/42d329e086d1bcba34ab503d8620884e.png" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://david.shanske.com/" class="p-name u-url">David Shanske</a>
+      </div>
+      <div class="permalink"><a href="https://david.shanske.com/2019/11/10/3041/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://beko.famkos.net/author/beko/"><img src="/img/berlin2/42eddb2fea9ebcc82e28fff4541a8994.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://beko.famkos.net/author/beko/" class="p-name u-url">Beko Pharm</a>
+      </div>
+      <div class="permalink"><a href="https://beko.famkos.net/2019/11/12/20688/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://tantek.com/"><img src="/img/berlin2/24973f5b1aadf07b673a59f7fe423721.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://tantek.com/" class="p-name u-url">Tantek Çelik</a>
+      </div>
+      <div class="permalink"><a href="https://tantek.com/2019/325/t1/indiewebcamp-berlin2-tickets">permalink</a></div>
+    </div>
+  </div>
+  </div>
+<div style="clear:both;"></div>
+
+    </div>
+  </div>
+
+
+
+  <div class="ui vertical stripe segment" id="schedule">
+    <div class="ui text container">
+      <h3 class="ui header">Schedule</h3>
+      <p>
+  <i class="calendar icon"></i> <time class="dt-start" datetime="2019-11-23">November 23</time>-<time class="dt-end" datetime="2019-11-24">24</time>, 2019<br/>
+  <i class="marker icon"></i> <span class="h-card p-location"><span class="p-name">Mozilla Berlin</span>, <span class="p-street-address">GSG-Hof Schlesische Straße, Building 3, 3rd floor, Schlesische Straße 27</span>, <span class="p-locality">Berlin</span>, <span class="p-country-name">Germany</span></span>
+</p>
+
+<div class="schedule-grid">
+<!--  <div class="day">-->
+<!--    <div class="header gold-bkg">-->
+<!--        Friday, February 22nd<br/>-->
+<!--        <span class="featured">Pre-Camp Meetup</span>-->
+<!--    </div>-->
+<!--    <div class="summary">-->
+<!--        The Pre-Camp Meetup is an informal social meetup for IndieWebCamp participants to catch up and get to know each other before the camp. -->
+<!--    </div>-->
+<!--    <div class="details">-->
+<!--        <ul>-->
+<!--            <li><span class="time">19:00</span> <span class="featured">Pre-Camp Meetup!</span></li>-->
+<!--        </ul>-->
+<!--        <span><a href="http://joesquared.com/">Joe Squared</a><br/><span>33 W. North Ave.</span></span>-->
+<!--        <p style="font-size:0.8em; margin-top: 1em;">Joe Squared is in Baltimore's Station North with great pizza, risotto, drink options, and more. Vegan and GF friendly.</p>-->
+<!--        <ul>-->
+<!--            <li><span class="time">21:00</span> <span class="featured">IndieWeb-themed* Comedy Show</span></li>-->
+<!--        </ul>-->
+<!--        <span><a href="http://www.bigimprov.org/">Baltimore Improv Group</a><br/><span>1727 N. Charles St.</span></span>-->
+<!--        <p style="font-size:0.8em; margin-top: 1em;">The Baltimore Improv Group (BIG) is a non-profit for improvisational theatre shows and instruction. Co-organizer Marty will be appearing in the evening's 9PM show.</p>-->
+<!--    </div>-->
+<!--  </div>-->
+  <div class="day" id="saturday">
+    <div class="header orange-bkg">
+      Saturday, November 23<br/>
+      <span class="featured">Learn, Share, Discuss!</span>
+    </div>
+    <div class="summary">
+      Day 1 is about discussing in a BarCamp-like environment. Bring a topic you'd like to discuss or join in on topics as they are added to the board.
+    </div>
+    <div class="details">
+      <ul>
+       <li><span class="time">9:00</span> Organizer setup</li>
+       <li><span class="time">9:30</span> Doors Open</li>
+       <li><span class="time">10:00</span> Introduction</li>
+       <li><span class="time">10:15</span> Keynotes</li>
+       <li><span class="time">11:00</span> Intros and Demos</li>
+       <li><span class="time">11:45</span> <a href="https://indieweb.org/session_facilitating">Session Planning</a></li>
+       <li><span class="time">12:00</span> Group photo &amp; lunch break</li>
+       <li><span class="time">13:15</span> Sessions</li>
+       <li><span class="time">18:00</span> End of sessions for Day 1</li>
+      </ul>
+    </div>    
+  </div>
+  <div class="day" id="sunday">
+    <div class="header red-bkg">
+      Sunday, November 24<br/>
+      <span class="featured">Create, Hack, Demo!</span>
+    </div>
+    <div class="summary">
+      Day 2 is about implementing what we discussed. Work with others or on your own. We'll have demos at the end of the day to see what everyone worked on!
+    </div>
+    <div class="details">
+      <ul>
+       <li><span class="time">9:00</span> Organizer setup</li>
+       <li><span class="time">9:30</span> Doors Open</li>
+       <li><span class="time">10:00</span> Day 2 kick-off</li>
+       <li><span class="time">10:30</span> Hack sessions</li>
+       <li><span class="time">12:45</span> Lunch</li>
+       <li><span class="time">14:00</span> Hack sessions continue</li>
+       <li><span class="time">16:00</span> Demos</li>
+       <li><span class="time">17:15</span> Clean-up</li>
+       <li><span class="time">17:30</span> Camp closed</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<br/>
+
+<p>Schedule is subject to change. View the <a href="https://indieweb.org/2019/Berlin2/Schedule">full schedule grid</a> on the IndieWeb wiki for the latest updates.</p>
+
+<br/>
+
+<h3 class="ui header" id="keynotes">Keynotes</h3>
+<div class="keynote-speakers">
+  <div class="speaker">
+    <a href="https://www.optoutools.com/"><img src="/images/teresa.jpg" /></a>
+    <p class="name">Teresa Ingram</p>
+    <p class="role">Towards A More Civil & Thoughtful Social Web</p>
+  </div>
+  <div class="speaker">
+    <a href="http://hag.codes/"><img src="/images/yulia.jpg" /></a>
+    <p class="name">Yulia Startsev</p>
+    <p class="role">My First IndieWebCamp</p>
+  </div>
+</div>
+
+<h3 class="ui header" id="organizers">Organizers</h3>
+<div class="keynote-speakers">
+  <div class="speaker">
+    <a href="http://hag.codes/"><img src="/images/yulia.jpg" /></a>
+    <p class="name">Yulia Startsev</p>
+  </div>
+  <div class="speaker">
+    <a href="https://tantek.com/"><img src="/images/tantek.jpg" /></a>
+    <p class="name">Tantek Çelik</p>
+  </div>
+  <div class="speaker">
+    <a href="https://rosemaryorchard.com/"><img src="/images/rose.jpg" /></a>
+    <p class="name">Rosemary&nbsp;Orchard</p>
+  </div>
+</div>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment orange-bkg" id="social-media-section">
+    <div class="ui text container">
+      <div style="font-size: 2em; text-align: center;" class="carrot-white">
+        #indiewebcamp
+      </div>
+      <div style="font-size: 4em; text-align: center;" class="social-media-icons">
+        <a href="https://indieweb.org"><i class="ui attach icon"></i></a>
+        <a href="https://twitter.com/indiewebcamp"><i class="ui twitter icon"></i></a>
+        <a href="https://www.facebook.com/indiewebcamp/"><i class="ui facebook icon"></i></a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment nopadding" style="border-bottom: 0;" id="location">
+    <div id="map"></div>
+  </div>
+
+
+  <div class="ui vertical stripe segment" id="sponsors">
+    <div class="ui text container">
+      <h3 class="ui header">Sponsors</h3>
+      <!--<p>Special thanks to our sponsors who make it possible to provide food and space for the IndieWebCamp</p>-->
+
+<ul>
+   <li>
+    <span class="logo">
+      <a href="https://www.mozilla.org/"><img src="https://indieweb.org/sponsor-logos/full/mozilla-logo.png" style="max-width: 250px"></a>
+    </span>
+    <span class="description"><a href="https://www.mozilla.org/">Mozilla</a> is the not-for-profit behind the lightning fast Firefox browser. We put people over profit to give everyone more power online.</span>
+  </li>
+</ul>
+
+
+<h4 class="ui header">How to Sponsor</h4>
+<p>We would be thrilled to list you as a sponsor! See our sponsorship prospectus for details, or <a href="https://opencollective.com/indieweb">become a monthly supporter</a>.</p>
+<a class="ui button" href="https://indiewebcamp.com/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Download Sponsorship Prospectus (PDF)</a>
+
+    </div>
+  </div>
+
+
+  <div class="ui inverted vertical footer segment gold-bkg">
+    <div class="ui container">
+      <p>IndieWebCamp Berlin2 &bull; November 23–24, 2019 &bull; Berlin, Germany</p>
+      <ul>
+        <li><a href="https://indieweb.org/">IndieWebCamp Home Page</a></li>
+        <li><a href="https://indieweb.org/code-of-conduct">Code of Conduct</a></li>
+        <li><a href="https://www.mozilla.org/en-US/about/governance/policies/participation/">Mozilla Community Participation Guidelines</a></li>
+        <li><a href="https://indieweb.org/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Sponsorship Prospectus</a> (PDF)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+var map = L.map('map', {
+  scrollWheelZoom: false,
+  center: [52.4994682,13.4491388],
+  zoom: 13
+});
+
+var layer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+});
+map.addLayer(layer);
+
+var marker = L.marker([52.4994682,13.4491388]).addTo(map);
+marker.bindPopup("<b>Mozilla Berlin</b><br/>GSG-Hof Schlesische Straße<br/>Building 3, 3rd floor<br/>Schlesische Straße 27,<br/>10997 Berlin,<br/>Germany").openPopup();
+
+</script>
+</body>
+</html>

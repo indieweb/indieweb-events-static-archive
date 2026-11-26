@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+  <title>IndieWebCamp Baltimore 2018 - Baltimore, Maryland</title>
+
+
+  <link rel="stylesheet" type="text/css" href="/semantic/semantic.min.css">
+  <link rel="stylesheet" type="text/css" href="/assets/icomoon/style.css">
+  <link rel="stylesheet" type="text/css" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/leaflet/leaflet.css" />
+  <script src="/assets/jquery-2.2.0.min.js"></script>
+  <script src="/semantic/semantic.min.js"></script>
+  <script src="/assets/leaflet/leaflet.js"></script>
+
+  <meta property="og:url" content="https://2018.indieweb.org/baltimore">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IndieWebCamp Baltimore - Jan 20-21, 2018 - Baltimore, Maryland">
+  <meta property="og:description" content="IndieWebCamp Baltimore 2018 is a gathering for independent web creators of all kinds, from graphic artists, to designers, UX engineers, coders, hackers, to share ideas, actively work on creating for their own personal websites, and build upon each others creations.">
+  <meta property="og:image" content="https://2017.indieweb.org/assets/2014-indieweb-movement.jpg">
+
+  <script>
+  $(document)
+    .ready(function() {
+
+      // fix menu when passed
+      $('.masthead')
+        .visibility({
+          once: false,
+          onBottomPassed: function() {
+            $('.fixed.menu').transition('fade in');
+          },
+          onBottomPassedReverse: function() {
+            $('.fixed.menu').transition('fade out');
+          }
+        })
+      ;
+
+      // create sidebar and attach to menu open
+      $('.ui.sidebar')
+        .sidebar('attach events', '.toc.item')
+      ;
+
+    })
+  ;
+  </script>
+</head>
+<body class="h-event">
+
+<!-- Following Menu -->
+<div class="ui large top fixed hidden menu">
+  <div class="ui container">
+        <a class="active item" href="#about">About</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <!-- <a class="item" href="#travel-assistance">Travel Assistance</a> -->
+    <a class="item" href="#sponsors">Sponsors</a>
+<!--     
+    <div class="right menu">
+      <div class="item">
+        <a class="ui primary button">Sign Up</a>
+      </div>
+    </div>
+ -->
+  </div>
+</div>
+
+<!-- Sidebar Menu -->
+<div class="ui vertical inverted sidebar menu">
+      <a class="active item" href="#about">About</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <!-- <a class="item" href="#travel-assistance">Travel Assistance</a> -->
+    <a class="item" href="#sponsors">Sponsors</a>
+</div>
+
+
+<!-- Page Contents -->
+<div class="pusher">
+  <div class="ui inverted vertical masthead center aligned segment gold-bkg">
+
+    <div class="ui container">
+      <div class="ui large secondary inverted pointing menu">
+        <a class="toc item">
+          <i class="sidebar icon"></i>
+        </a>
+            <a class="active item" href="#about">About</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <!-- <a class="item" href="#travel-assistance">Travel Assistance</a> -->
+    <a class="item" href="#sponsors">Sponsors</a>
+      </div>
+    </div>
+
+    <div class="ui text container event-header">
+
+      <h1 class="ui inverted header p-name">
+        IndieWebCamp Baltimore      </h1>
+
+      <h2>Jan 20-21, 2018</h2>
+      <h2>Baltimore, Maryland</h2>
+
+
+      <p class="summary p-summary">IndieWebCamp Baltimore 2018 is a gathering for independent web creators of all kinds, from graphic artists, to designers, UX engineers, coders, hackers, to share ideas, actively work on creating for their own personal websites, and build upon each others creations.</p>
+
+    </div>
+
+  </div>
+
+
+
+
+  <div class="ui vertical stripe segment" id="rsvps">
+    <div class="ui text container">
+      <h3 class="ui header">Indie RSVPs</h3>
+
+      <p>See <a href="https://indieweb.org/RSVP">indieweb.org/RSVP</a> for instructions on how to create an RSVP post. Once you've created the RSVP post which links to this page, send a Webmention and you'll appear below!</p>
+
+      <div class="rsvps">
+  <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://aaronparecki.com/">
+            <img src="/img/baltimore/562c41411269760d47b6b618bc7e2a44.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://aaronparecki.com/">
+           Aaron Parecki          </a>
+              </div>
+      <div class="permalink"><a href="https://aaronparecki.com/2017/12/09/16/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://eddiehinkle.com">
+            <img src="/img/baltimore/35bf5ef5782c2b7ccdcd5c4af907fbb9.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://eddiehinkle.com">
+           Eddie Hinkle          </a>
+              </div>
+      <div class="permalink"><a href="https://eddiehinkle.com/2017/12/11/11/rsvp/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://gregorlove.com/">
+            <img src="/img/baltimore/353bb3326fab238b93b240c4916ad001.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://gregorlove.com/">
+           gRegor Morrill          </a>
+              </div>
+      <div class="permalink"><a href="https://gregorlove.com/2017/12/im-attending-indiewebcamp-baltimore-2018/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://adambachman.org">
+            <img src="/img/baltimore/85893aea1c5189c0e6b7b43310b44538.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://adambachman.org">
+           Adam Bachman          </a>
+              </div>
+      <div class="permalink"><a href="https://adambachman.org/indie/rsvp/indieweb-rsvp.html">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://jonathanprozzi.net/author/jonathan/">
+            <img src="/img/baltimore/a7568b0b9b081d6ce26906d8bf261843.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://jonathanprozzi.net/author/jonathan/">
+           j-p          </a>
+              </div>
+      <div class="permalink"><a href="https://jonathanprozzi.net/indieweb/rsvp-to-indiewebcamp-baltimore-jan-20-21-2018/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://www.jjuran.org/">
+            <img src="/img/baltimore/ef94ba355cd35342ea8e8d016b246092.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://www.jjuran.org/">
+           Josh Juran          </a>
+              </div>
+      <div class="permalink"><a href="https://www.jjuran.org/2018/01/20/indiewebcamp-baltimore-2018/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://martymcgui.re/">
+            <img src="/img/baltimore/d4cf91a39a8a249710510596124c30fc.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://martymcgui.re/">
+           Marty McGuire          </a>
+              </div>
+      <div class="permalink"><a href="https://martymcgui.re/2017/12/07/110001/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://david.shanske.com/">
+            <img src="/img/baltimore/82a584901bda5575e0f76e01a31a6be2.png" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://david.shanske.com/">
+           David Shanske          </a>
+              </div>
+      <div class="permalink"><a href="https://david.shanske.com/2018/01/18/indiewebcamp-baltimore-jan-20-21-2018-baltimore-maryland/">permalink</a></div>
+    </div>
+  </div>
+  </div>
+<div style="clear:both;"></div>
+
+      <h3 class="ui header">Tickets</h3>
+
+      <p>The people below registered for a ticket through the registration system.</p>
+      <div class="rsvps">
+      <div class="rsvp">
+        <div class="profile-photo">
+                      <img src="https://www.gravatar.com/avatar/18c66fd44bf0c76634969dec3197dde3.jpg?d=https%3A%2F%2F2017.indieweb.org%2Fassets%2Fno-photo.png" width="48" class="photo">
+                  </div>
+        <div class="profile-info">
+          <div>
+                          Bella Palumbi                      </div>    
+        </div>    
+      </div>
+            <div class="rsvp">
+        <div class="profile-photo">
+                      <img src="https://www.gravatar.com/avatar/adb2ae5474e342db46016d68b6ac1b1a.jpg?d=https%3A%2F%2F2017.indieweb.org%2Fassets%2Fno-photo.png" width="48" class="photo">
+                  </div>
+        <div class="profile-info">
+          <div>
+                          Matthew Burleigh                      </div>    
+        </div>    
+      </div>
+            <div class="rsvp">
+        <div class="profile-photo">
+                      <img src="https://www.gravatar.com/avatar/6343f5f34418707a5cc924f85be5e9f3.jpg?d=https%3A%2F%2F2017.indieweb.org%2Fassets%2Fno-photo.png" width="48" class="photo">
+                  </div>
+        <div class="profile-info">
+          <div>
+                          Jeb Jennings                      </div>    
+        </div>    
+      </div>
+            <div class="rsvp">
+        <div class="profile-photo">
+                      <img src="https://www.gravatar.com/avatar/381f6cb90d910f1dc9f874d81ea2b8d1.jpg?d=https%3A%2F%2F2017.indieweb.org%2Fassets%2Fno-photo.png" width="48" class="photo">
+                  </div>
+        <div class="profile-info">
+          <div>
+                          Matthew Griffin                      </div>    
+        </div>    
+      </div>
+            <div class="rsvp">
+        <div class="profile-photo">
+                      <img src="https://www.gravatar.com/avatar/4a60f1d9907297cbea05105a8be1578b.jpg?d=https%3A%2F%2F2017.indieweb.org%2Fassets%2Fno-photo.png" width="48" class="photo">
+                  </div>
+        <div class="profile-info">
+          <div>
+                          Elimelech Oshinsky                      </div>    
+        </div>    
+      </div>
+            <div class="rsvp">
+        <div class="profile-photo">
+          <a href="http://www.adamayd.com">            <img src="https://www.gravatar.com/avatar/a5da31830591be7922975ebe07931d01.jpg?d=https%3A%2F%2F2017.indieweb.org%2Fassets%2Fno-photo.png" width="48" class="photo">
+          </a>        </div>
+        <div class="profile-info">
+          <div>
+            <a href="http://www.adamayd.com">              Adam Ayd            </a>          </div>    
+        </div>    
+      </div>
+            <div class="rsvp">
+        <div class="profile-photo">
+          <a href="https://tenon.io">            <img src="https://www.gravatar.com/avatar/53580624a9aee875a4b6f82e68a33344.jpg?d=https%3A%2F%2F2017.indieweb.org%2Fassets%2Fno-photo.png" width="48" class="photo">
+          </a>        </div>
+        <div class="profile-info">
+          <div>
+            <a href="https://tenon.io">              Karl Groves            </a>          </div>    
+        </div>    
+      </div>
+            <div class="rsvp">
+        <div class="profile-photo">
+          <a href="http://amyhurst.com">            <img src="https://www.gravatar.com/avatar/d36ea49e42eaeb32374265c179eed72f.jpg?d=https%3A%2F%2F2017.indieweb.org%2Fassets%2Fno-photo.png" width="48" class="photo">
+          </a>        </div>
+        <div class="profile-info">
+          <div>
+            <a href="http://amyhurst.com">              Amy Hurst            </a>          </div>    
+        </div>    
+      </div>
+            <div class="rsvp">
+        <div class="profile-photo">
+          <a href="http://arturpaikin.com">            <img src="https://www.gravatar.com/avatar/c32ae87863e9a773986f65f5d369e551.jpg?d=https%3A%2F%2F2017.indieweb.org%2Fassets%2Fno-photo.png" width="48" class="photo">
+          </a>        </div>
+        <div class="profile-info">
+          <div>
+            <a href="http://arturpaikin.com">              Artur Paykin            </a>          </div>    
+        </div>    
+      </div>
+            <div class="rsvp">
+        <div class="profile-photo">
+          <a href="http://www.russellheimlich.com">            <img src="https://www.gravatar.com/avatar/697c7f4ee06b6c547dd951aef547e439.jpg?d=https%3A%2F%2F2017.indieweb.org%2Fassets%2Fno-photo.png" width="48" class="photo">
+          </a>        </div>
+        <div class="profile-info">
+          <div>
+            <a href="http://www.russellheimlich.com">              Russell Heimlich            </a>          </div>    
+        </div>    
+      </div>
+            <div class="rsvp">
+        <div class="profile-photo">
+          <a href="http://Derekfields.is">            <img src="https://www.gravatar.com/avatar/da58c26d382121da8a304c5379b564f2.jpg?d=https%3A%2F%2F2017.indieweb.org%2Fassets%2Fno-photo.png" width="48" class="photo">
+          </a>        </div>
+        <div class="profile-info">
+          <div>
+            <a href="http://Derekfields.is">              Derek Fields            </a>          </div>    
+        </div>    
+      </div>
+      
+    <div class="rsvp">
+    <div class="profile-info">
+      and 9 private registrations
+    </div>
+  </div>
+  
+</div>
+<div style="clear:both;"></div>
+
+    </div>
+  </div>
+
+
+
+  <div class="ui vertical stripe segment" id="schedule">
+    <div class="ui text container">
+      <h3 class="ui header">Schedule</h3>
+      <p>
+  <i class="calendar icon"></i> <time class="dt-start" datetime="2018-01-20">January 20</time>-<time class="dt-end" datetime="2018-01-21">21</time>, 2018<br>
+  <i class="marker icon"></i> <span class="h-card p-location"><span class="p-name">Digital Harbor Foundation Tech Center</span>, <span class="p-street-address">1045 Light St.</span>, <span class="p-locality">Baltimore</span>, <span class="p-region">Maryland</span></span>
+</p>
+
+<div class="schedule-grid">
+  <div class="day">
+    <div class="header gold-bkg">
+        Friday, January 19th<br/>
+        <span class="featured">Pre-Camp Meetup</span>
+    </div>
+    <div class="summary">
+        The Pre-Camp Meetup is an informal social meetup for IndieWebCamp participants to catch up and get to know each other before the camp. 
+    </div>
+    <div class="details">
+        <ul>
+            <li><span class="time">19:00</span> <span class="featured">Pre-Camp Meetup!</span></li>
+        </ul>
+        <span><a href="http://joesquared.com/">Joe Squared</a><br/><span>33 W. North Ave.</span></span>
+        <p style="font-size:0.8em; margin-top: 1em;">Joe Squared is in Baltimore's Station North with great pizza, risotto, drink options, and more. Vegan and GF friendly.</p>
+        <ul>
+            <li><span class="time">21:00</span> <span class="featured">IndieWeb-themed* Comedy Show</span></li>
+        </ul>
+        <span><a href="http://www.bigimprov.org/">Baltimore Improv Group</a><br/><span>1727 N. Charles St.</span></span>
+        <p style="font-size:0.8em; margin-top: 1em;">The Baltimore Improv Group (BIG) is a non-profit for improvisational theatre shows and instruction. Co-organizer Marty will be appearing in the evening's 9PM show.</p>
+    </div>
+  </div>
+  <div class="day">
+    <div class="header orange-bkg">
+      Saturday, January 20<br>
+      <span class="featured">Learn, Share, Discuss!</span>
+    </div>
+    <div class="summary">
+      Day 1 starts with introductions, demos of personal sites, a review of the IndieWeb community and development building blocks, then BarCamp-style brainstorming and discussion sessions.
+    </div>
+    <div class="details">
+      <ul>
+        <li><span class="time">9:00</span> Doors open</li>
+        <li><span class="time">10:00</span> <a href="https://indieweb.org/2018/Baltimore/Introductions">Introductions &amp; Personal Site Demos</a></li>
+        <li><span class="time">10:45</span> IndieWeb Building Blocks</li>
+        <li><span class="time">11:30</span> <a href="https://indieweb.org/session_facilitating">Session Proposals &amp; Scheduling</a></li>
+        <li><span class="time">12:00</span> Group photo &amp; Lunch</li>
+        <li><span class="time">13:15 - 17:40</span> <a href="https://indieweb.org/2018/Baltimore/Sessions">Sessions</a> (45min)</li>
+        <li><span class="time">17:45 - 18:00</span> Intro to Day 2</li>
+        <li>Self-Organized Dinner</li>
+      </ul>
+    </div>    
+  </div>
+  <div class="day">
+    <div class="header red-bkg">
+      Sunday, January 21<br>
+      <span class="featured">Create, Hack, Demo!</span>
+    </div>
+    <div class="summary">
+      Day 2 make things on and for your personal site! Collaborate with others or work on your own to improve at least one thing on your personal site, no matter how small or how epic.
+    </div>
+    <div class="details">
+      <ul>
+        <li><span class="time">9:00</span> Doors open, badges, coffee, and breakfast!</li>
+        <li><span class="time">9:30</span> Day 2 kickoff &amp; project intros</li>
+        <li><span class="time">10:00</span> Start creating!</li>
+        <li><span class="time">12:00</span> Group photo &amp; lunch</li>
+        <li><span class="time">13:00</span> Creating sessions continue</li>
+        <li><span class="time">16:00</span> <a href="https://indieweb.org/2018/Baltimore/Demos">Demos</a></li>
+        <li><span class="time">17:15</span> <span class="featured">Camp closed!</span></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<br>
+
+<!--
+
+45-minute sessions + 10 minute break
+
+13:15 - 14:00
+14:10 - 14:55
+15:05 - 15:50
+16:00 - 16:45
+16:55 - 17:40
+17:45 - 18:00 Intro to Day 2
+
+
+45-minute sessions + 10 minute break
+
+13:30 - 14:15
+14:25 - 15:10
+15:25 - 16:05
+16:15 - 17:00
+17:10 - 17:55
+17:55 - 18:00 Intro to Day 2
+
+-->
+
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment orange-bkg" id="social-media-section">
+    <div class="ui text container">
+      <div style="font-size: 2em; text-align: center;" class="carrot-white">
+        #indiewebcamp
+      </div>
+      <div style="font-size: 4em; text-align: center;" class="social-media-icons">
+        <a href="https://indieweb.org"><i class="ui attach icon"></i></a>
+        <a href="https://twitter.com/indiewebcamp"><i class="ui twitter icon"></i></a>
+        <a href="https://www.facebook.com/indiewebcamp/"><i class="ui facebook icon"></i></a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment nopadding" style="border-bottom: 0;" id="location">
+    <div id="map"></div>
+  </div>
+
+
+  <!--
+  <div class="ui vertical stripe segment" id="travel-assistance">
+    <div class="ui text container">
+      <h3 class="ui header">Travel Assistance</h3>
+          </div>
+  </div>
+  -->
+
+
+  <div class="ui vertical stripe segment" id="sponsors">
+    <div class="ui text container">
+      <h3 class="ui header">Sponsors</h3>
+      <p>Special thanks to our sponsors who make it possible to provide food and space for the IndieWeb Summit</p>
+
+<ul>
+  <li>
+    <span class="logo">
+      <a href="https://www.digitalharbor.org/"><img src="https://indieweb.org/sponsor-logos/full/digital-harbor-foundation-logo.png" style="width: 130px;"></a>
+    </span>
+    <span class="description"><a href="https://www.digitalharbor.org/">The Digital Harbor Foundation</a> is dedicated to fostering learning, creativity, productivity, and community through education. In 2013 we transformed a closed-down rec center in Baltimore City into a vibrant Tech Center for youth.</span>
+  </li>
+  <li>
+    <span class="logo">
+      <a href="https://martymcgui.re/podcasts/indieweb/"><img src="https://indieweb.org/sponsor-logos/full/this-week-audio-edition-logo.png" style="width: 130px;"></a>
+    </span>
+    <span class="description"><a href="https://martymcgui.re/podcasts/indieweb/">This Week in the IndieWeb Audio Edition</a> is a weekly podcast summarizing activity in the IndieWeb community based on the <a href="http://indieweb.org/this-week">weekly newsletter</a>.</span>
+  </li>
+</ul>
+
+
+<h4 class="ui header">How to Sponsor</h4>
+<p>We would be thrilled to list you as a sponsor! See our sponsorship prospectus for details, or <a href="https://opencollective.com/indieweb">become a monthly supporter</a>.</p>
+<a class="ui button" href="https://indiewebcamp.com/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Download Sponsorship Prospectus (PDF)</a>
+
+    </div>
+  </div>
+
+
+
+  <div class="ui inverted vertical footer segment gold-bkg">
+    <div class="ui container">
+      <p>IndieWebCamp Baltimore &bull; Jan 20-21, 2018 &bull; Baltimore, Maryland</p>
+      <ul>
+        <li><a href="https://indieweb.org/">IndieWebCamp Home Page</a></li>
+        <li><a href="https://indieweb.org/code-of-conduct">Code of Conduct</a></li>
+        <li><a href="https://indieweb.org/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Sponsorship Prospectus</a> (PDF)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+var map = L.map('map', {
+  scrollWheelZoom: false,
+  center: [39.277222, -76.612136],
+  zoom: 13
+});
+
+var layer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+});
+map.addLayer(layer);
+
+var marker = L.marker([39.277222, -76.612136]).addTo(map);
+marker.bindPopup("<b>Digital Harbor Foundation Tech Center</b><br>1045 Light St.<br>Baltimore, Maryland").openPopup();
+
+// var marker2 = L.marker([45.526159, -122.675330]).addTo(map);
+// marker2.bindPopup("<b>Pints</b><br>412 NW 5th Ave.<br>Portland, Oregon");
+
+// $(function(){
+//   $(".popup").popup();
+// });
+
+</script>
+</body>
+</html>

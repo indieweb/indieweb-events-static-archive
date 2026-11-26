@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+  <title>IndieWebCamp Nürnberg 2018 - Nürnberg, Germany</title>
+
+
+  <link rel="stylesheet" type="text/css" href="/semantic/semantic.min.css">
+  <link rel="stylesheet" type="text/css" href="/assets/icomoon/style.css">
+  <link rel="stylesheet" type="text/css" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/leaflet/leaflet.css" />
+  <script src="/assets/jquery-2.2.0.min.js"></script>
+  <script src="/semantic/semantic.min.js"></script>
+  <script src="/assets/leaflet/leaflet.js"></script>
+
+  <meta property="og:url" content="https://2018.indieweb.org/nuremberg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IndieWebCamp Nürnberg - Oct 20-21, 2018 - Nürnberg, Germany">
+  <meta property="og:description" content="IndieWebCamp Nürnberg 2018 is a gathering for independent web creators of all kinds, from graphic artists, to designers, UX engineers, coders, hackers, to share ideas, actively work on creating for their own personal websites, and build upon each others creations.">
+  <meta property="og:image" content="https://2018.indieweb.org/assets/2014-indieweb-movement.jpg">
+
+  <script>
+  $(document)
+    .ready(function() {
+
+      // fix menu when passed
+      $('.masthead')
+        .visibility({
+          once: false,
+          onBottomPassed: function() {
+            $('.fixed.menu').transition('fade in');
+          },
+          onBottomPassedReverse: function() {
+            $('.fixed.menu').transition('fade out');
+          }
+        })
+      ;
+
+      // create sidebar and attach to menu open
+      $('.ui.sidebar')
+        .sidebar('attach events', '.toc.item')
+      ;
+
+    })
+  ;
+  </script>
+</head>
+<body class="h-event">
+
+<!-- Following Menu -->
+<div class="ui large top fixed hidden menu">
+  <div class="ui container">
+        <a class="active item" href="#about">About</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <!-- <a class="item" href="#travel-assistance">Travel Assistance</a> -->
+    <a class="item" href="#sponsors">Sponsors</a>
+<!--     
+    <div class="right menu">
+      <div class="item">
+        <a class="ui primary button">Sign Up</a>
+      </div>
+    </div>
+ -->
+  </div>
+</div>
+
+<!-- Sidebar Menu -->
+<div class="ui vertical inverted sidebar menu">
+      <a class="active item" href="#about">About</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <!-- <a class="item" href="#travel-assistance">Travel Assistance</a> -->
+    <a class="item" href="#sponsors">Sponsors</a>
+</div>
+
+
+<!-- Page Contents -->
+<div class="pusher">
+  <div class="ui inverted vertical masthead center aligned segment gold-bkg">
+
+    <div class="ui container">
+      <div class="ui large secondary inverted pointing menu">
+        <a class="toc item">
+          <i class="sidebar icon"></i>
+        </a>
+            <a class="active item" href="#about">About</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <!-- <a class="item" href="#travel-assistance">Travel Assistance</a> -->
+    <a class="item" href="#sponsors">Sponsors</a>
+      </div>
+    </div>
+
+    <div class="ui text container event-header">
+
+      <h1 class="ui inverted header p-name">
+        IndieWebCamp Nürnberg      </h1>
+
+      <h2>Oct 20-21, 2018</h2>
+      <h2>Nürnberg, Germany</h2>
+
+
+      <p class="summary p-summary">IndieWebCamp Nürnberg 2018 is a gathering for independent web creators of all kinds, from graphic artists, to designers, UX engineers, coders, hackers, to share ideas, actively work on creating for their own personal websites, and build upon each others creations.</p>
+
+    </div>
+
+  </div>
+
+
+
+
+  <div class="ui vertical stripe segment" id="rsvps">
+    <div class="ui text container">
+      <h3 class="ui header">Indie RSVPs</h3>
+
+      <p>See <a href="https://indieweb.org/RSVP">indieweb.org/RSVP</a> for instructions on how to create an RSVP post. Once you've created the RSVP post which links to this page, send a Webmention and you'll appear below!</p>
+
+      <div class="rsvps">
+  <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://aaronparecki.com/">
+            <img src="/img/nuremberg/d4d11f51f62459b77402b03b3b465d66.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://aaronparecki.com/">
+           Aaron Parecki          </a>
+              </div>
+      <div class="permalink"><a href="https://aaronparecki.com/2018/04/27/8/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://seblog.nl">
+            <img src="/img/nuremberg/b3f87cb378454a19b0fe361af5362e92.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://seblog.nl">
+           Sebastiaan Andeweg          </a>
+              </div>
+      <div class="permalink"><a href="https://seblog.nl/2018/05/01/3/iwc-nuremberg">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        </div>
+    <div class="profile-info">
+      <div>
+              </div>
+      <div class="permalink"><a href="https://www.zylstra.org/blog/2018/09/4730/">permalink</a></div>
+    </div>
+  </div>
+  </div>
+<div style="clear:both;"></div>
+
+      <h3 class="ui header">Tickets</h3>
+
+      <p>Please still register for a ticket above, which the organizers use to know how much food to provide!</p>
+      <div class="rsvps">
+
+  
+</div>
+<div style="clear:both;"></div>
+
+    </div>
+  </div>
+
+
+
+  <div class="ui vertical stripe segment" id="schedule">
+    <div class="ui text container">
+      <h3 class="ui header">Schedule</h3>
+      <p>
+  <i class="calendar icon"></i> <time class="dt-start" datetime="2018-10-20">October 20</time>-<time class="dt-end" datetime="2018-10-21">21</time>, 2018<br>
+  <i class="marker icon"></i> <span class="h-card p-location"><span class="p-name">tollwerk</span>, <span class="p-street-address">Klingenhofstraße 5</span>, <span class="p-locality">Nürnberg</span>, <span class="p-country-name">Germany</span></span>
+</p>
+
+<div class="schedule-grid">
+  <div class="day">
+    <div class="header orange-bkg">
+      Saturday, October 20<br>
+      <span class="featured">Keynotes &amp; Discussions</span>
+    </div>
+    <div class="summary">
+      Day 1 is about discussing in a BarCamp-like environment. Bring a topic you'd like to discuss or join in on topics as they are added to the board.
+    </div>
+    <div class="details">
+      <ul>
+        <li><span class="time">9:00</span> Organizer Setup</li>
+        <li><span class="time">9:30</span> Doors Open - Breakfast</li>
+        <li><span class="time">10:00</span> Introductions &amp; Personal Site Demos</li>
+        <li><span class="time">11:45</span> Session Proposals &amp; Scheduling</li>
+        <li><span class="time">12:30</span> Group Photo &amp; Lunch (provided)</li>
+        <li><span class="time">13:15 - 17:40</span> <a href="https://indieweb.org/2018/Nuremberg/Sessions">Sessions</a> (45min)</li>
+        <li><span class="time">18:00 - 18:15</span> Intro to Day 2</li>
+      </ul>
+    </div>    
+  </div>
+  <div class="day">
+    <div class="header red-bkg">
+      Sunday, October 21<br>
+      <span class="featured">Create, Hack, Demo!</span>
+    </div>
+    <div class="summary">
+      Day 2 make things on and for your personal site! Collaborate with others or work on your own to improve at least one thing on your personal site, no matter how small or how epic.
+    </div>
+    <div class="details">
+      <ul>
+        <li><span class="time">9:00</span> Organizer setup</li>
+        <li><span class="time">10:00</span> Day 2 Kick-Off!</li>
+        <li><span class="time">10:30</span> Start Creating!</li>
+        <li><span class="time">12:45</span> Lunch (provided)</li>
+        <li><span class="time">14:00</span> Creating sessions continue</li>
+        <li><span class="time">16:35</span> <a href="https://indieweb.org/2018/Nuremberg/Demos">Demos</a></li>
+        <li><span class="time">17:45</span> Cleanup</li>
+        <li><span class="time">18:00</span> <span class="featured">Camp closed!</span></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<br>
+
+<!--
+
+45-minute sessions + 10 minute break
+
+13:15 - 14:00
+14:10 - 14:55
+15:05 - 15:50
+16:00 - 16:45
+16:55 - 17:40
+17:45 - 18:00 Intro to Day 2
+
+
+45-minute sessions + 10 minute break
+
+13:30 - 14:15
+14:25 - 15:10
+15:25 - 16:05
+16:15 - 17:00
+17:10 - 17:55
+17:55 - 18:00 Intro to Day 2
+
+-->
+
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment orange-bkg" id="social-media-section">
+    <div class="ui text container">
+      <div style="font-size: 2em; text-align: center;" class="carrot-white">
+        #indiewebcamp
+      </div>
+      <div style="font-size: 4em; text-align: center;" class="social-media-icons">
+        <a href="https://indieweb.org"><i class="ui attach icon"></i></a>
+        <a href="https://twitter.com/indiewebcamp"><i class="ui twitter icon"></i></a>
+        <a href="https://www.facebook.com/indiewebcamp/"><i class="ui facebook icon"></i></a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment nopadding" style="border-bottom: 0;" id="location">
+    <div id="map"></div>
+  </div>
+
+
+  <!--
+  <div class="ui vertical stripe segment" id="travel-assistance">
+    <div class="ui text container">
+      <h3 class="ui header">Travel Assistance</h3>
+          </div>
+  </div>
+  -->
+
+
+  <div class="ui vertical stripe segment" id="sponsors">
+    <div class="ui text container">
+      <h3 class="ui header">Sponsors</h3>
+      <p>Special thanks to our sponsors who make it possible to provide food and space for the IndieWeb Summit</p>
+
+<ul>
+  <li>
+    <span class="logo">
+      <a href="https://tollwerk.de/"><img src="https://indieweb.org/sponsor-logos/full/tollwerk-logo.png" style="width: 130px;"></a>
+    </span>
+    <span class="description"><a href="https://tollwerk.de/">Tollwerk</a> is a Nuremberg based web & advertisement agency focused on TYPO3, responsive web design, performance & accessibility as well as print advertisement.</span>
+  </li>
+</ul>
+
+
+<h4 class="ui header">How to Sponsor</h4>
+<p>We would be thrilled to list you as a sponsor! See our sponsorship prospectus for details, or <a href="https://opencollective.com/indieweb">become a monthly supporter</a>.</p>
+<a class="ui button" href="https://indiewebcamp.com/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Download Sponsorship Prospectus (PDF)</a>
+
+    </div>
+  </div>
+
+
+
+  <div class="ui inverted vertical footer segment gold-bkg">
+    <div class="ui container">
+      <p>IndieWebCamp Nürnberg &bull; Oct 20-21, 2018 &bull; Nürnberg, Germany</p>
+      <ul>
+        <li><a href="https://indieweb.org/">IndieWebCamp Home Page</a></li>
+        <li><a href="https://indieweb.org/code-of-conduct">Code of Conduct</a></li>
+        <li><a href="https://indieweb.org/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Sponsorship Prospectus</a> (PDF)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+var map = L.map('map', {
+  scrollWheelZoom: false,
+  center: [49.475138, 11.106758],
+  zoom: 13
+});
+
+var layer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+});
+map.addLayer(layer);
+
+var marker = L.marker([49.475138, 11.106758]).addTo(map);
+marker.bindPopup("<b>tollwerk</b><br>Klingenhofstraße 5, 90411<br>Nürnberg, Germany").openPopup();
+
+</script>
+</body>
+</html>

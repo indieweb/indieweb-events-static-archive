@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+  <title>IndieWebCamp London 2020 - Online only</title>
+
+
+  <link rel="stylesheet" type="text/css" href="/semantic/semantic.min.css">
+  <link rel="stylesheet" type="text/css" href="/assets/icomoon/style.css">
+  <link rel="stylesheet" type="text/css" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/leaflet/leaflet.css" />
+  <script src="/assets/jquery-2.2.0.min.js"></script>
+  <script src="/semantic/semantic.min.js"></script>
+  <script src="/assets/leaflet/leaflet.js"></script>
+
+  <meta property="og:url" content="https://2020.indieweb.org/london">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IndieWebCamp London - Mar 14-15, 2020 - Online only">
+  <meta property="og:description" content="IndieWebCamp London 2020 is a gathering for independent web creators of all kinds, from graphic artists, to designers, UX engineers, coders, hackers, to share ideas, actively work on creating for their own personal websites, and build upon each others creations.">
+
+  <script>
+  $(document)
+    .ready(function() {
+
+      // fix menu when passed
+      $('.masthead')
+        .visibility({
+          once: false,
+          onBottomPassed: function() {
+            $('.fixed.menu').transition('fade in');
+          },
+          onBottomPassedReverse: function() {
+            $('.fixed.menu').transition('fade out');
+          }
+        })
+      ;
+
+      // create sidebar and attach to menu open
+      $('.ui.sidebar')
+        .sidebar('attach events', '.toc.item')
+      ;
+
+    })
+  ;
+  </script>
+</head>
+<body class="h-event">
+
+<!-- Following Menu -->
+<div class="ui large top fixed hidden menu">
+  <div class="ui container">
+        <a class="item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#add-info">Additional Information</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+<!--
+    <div class="right menu">
+      <div class="item">
+        <a class="ui primary button">Sign Up</a>
+      </div>
+    </div>
+ -->
+  </div>
+</div>
+
+<!-- Sidebar Menu -->
+<div class="ui vertical inverted sidebar menu">
+      <a class="item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#add-info">Additional Information</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+</div>
+
+
+<!-- Page Contents -->
+<div class="pusher">
+  <div class="ui inverted vertical masthead center aligned segment gold-bkg">
+
+    <div class="ui container">
+      <div class="ui large secondary inverted pointing menu">
+        <a class="toc item">
+          <i class="sidebar icon"></i>
+        </a>
+            <a class="item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#add-info">Additional Information</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+      </div>
+    </div>
+
+    <div class="ui text container event-header">
+
+      <h1 class="ui inverted header p-name">
+        IndieWebCamp London      </h1>
+
+      <h2>Mar 14-15, 2020</h2>
+
+      <div class="alert">
+        <h2>Online only</h2>
+        <p>Unfortunately, we have decided to accept ONLY REMOTE participation for IndieWebCamp London on 14th and 15th March 2020.</p>
+        <p>It is a very difficult decision to make, but we have the safety of all participants in mind and have to put it as the highest priority of all. We apologize for the disappointment and inconvenience that it has caused. If you need assistance regarding your scheduled travel, please feel free to <a href="https://indieweb.org/2020/London#Organizers">reach out to us</a>.</p>
+      </div>
+      <p class="summary p-summary">IndieWebCamp London 2020 is a gathering for independent web creators of all kinds, from graphic artists, to designers, UX engineers, coders, hackers, to share ideas, actively work on creating for their own personal websites, and build upon each others creations.</p>
+
+    </div>
+
+  </div>
+
+
+  <div class="ui vertical stripe segment" id="register">
+    <div class="ui text container">
+      <h3 class="ui header">Register</h3>
+      <p>Registrations now closed for this event.</p>
+      <p>See more related events at <a href="https://events.indieweb.org/">events.indieweb.org</a></p>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment" id="rsvps">
+    <div class="ui text container">
+
+      <h3 class="ui header" id="indie-rsvps">Indie RSVPs</h3>
+
+      <p>See <a href="https://indieweb.org/RSVP">indieweb.org/RSVP</a> for instructions on how to create an RSVP post. Once you've created the RSVP post which links to this page, send a Webmention and you'll appear below!</p>
+
+      <div class="rsvps">
+  <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://alisonw.uk/profile/alisonw"><img src="/img/london/d6158e9896cf539fd29d993e11ba7220.png" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://alisonw.uk/profile/alisonw" class="p-name u-url">AlisonW</a>
+      </div>
+      <div class="permalink"><a href="https://alisonw.uk/2019/12/27/yes-in-person-for-first-day-online-or-in-person">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://blog.voss.co/profile/voss"><img src="/img/london/fcde4f3417c1a7f5fa2405ba4bd2c663.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://blog.voss.co/profile/voss" class="p-name u-url">Jonas Voss</a>
+      </div>
+      <div class="permalink"><a href="https://blog.voss.co/2019/yes-looking-forward-to-attending-my-2nd-iwc-and-this">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://www.jvt.me"><img src="/img/london/1d6e99557e5daa9271c2eae93901b929.png" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://www.jvt.me" class="p-name u-url">Jamie Tanna</a>
+      </div>
+      <div class="permalink"><a href="https://www.jvt.me/mf2/2019/12/9fdbt/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://doubleloop.net/"><img src="/img/london/eb6dfc89b39fe55217eaffc6487f7657.png" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://doubleloop.net/" class="p-name u-url">Neil Mather</a>
+      </div>
+      <div class="permalink"><a href="https://doubleloop.net/2020/01/03/6504/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://calumryan.com/"><img src="/img/london/00ff6486e0e3c416cfaf0ce086388461.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://calumryan.com/" class="p-name u-url">Calum Ryan</a>
+      </div>
+      <div class="permalink"><a href="https://calumryan.com/note/3345">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://danq.me/"><img src="/img/london/723e3b88bb166fe51763921d014c66a3.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://danq.me/" class="p-name u-url">Dan Q</a>
+      </div>
+      <div class="permalink"><a href="https://danq.me/2020/02/10/rsvp-iwc-london-2020-yes/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://barryfrost.com/"><img src="/img/london/9ddee7dd375d5064f1511006f57d586a.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://barryfrost.com/" class="p-name u-url">Barry Frost</a>
+      </div>
+      <div class="permalink"><a href="https://barryfrost.com/2020/02/iwclondon">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://carolgilabert.me"><img src="/img/london/8bf5c3f1d320ced445129c4d58ae979c.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://carolgilabert.me" class="p-name u-url">Carolina Gilabert</a>
+      </div>
+      <div class="permalink"><a href="https://carolgilabert.me/events/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="http://known.kevinmarks.com/profile/kevinmarks"><img src="/img/london/80e9dd89fdfeae10415a29fc7458942e.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="http://known.kevinmarks.com/profile/kevinmarks" class="p-name u-url">Kevin Marks</a>
+      </div>
+      <div class="permalink"><a href="http://known.kevinmarks.com/2020/yes-ill-be-part-of-the-online-only-indiewebcamp-london">permalink</a></div>
+    </div>
+  </div>
+  </div>
+<div style="clear:both;"></div>
+
+    </div>
+  </div>
+
+
+
+  <div class="ui vertical stripe segment" id="schedule">
+    <div class="ui text container">
+      <h3 class="ui header">Schedule</h3>
+      <p>
+  <i class="calendar icon"></i> <time class="dt-start" datetime="2020-03-14">March 14</time>-<time class="dt-end" datetime="2020-03-15">15</time>, 2020<br/>
+  <i class="marker icon"></i> Online
+</p>
+
+<div class="schedule-grid">
+  <div class="day">
+    <div class="header gold-bkg">
+        <span class="featured">Pre-Camp Help</span>
+    </div>
+    <div class="summary">
+      For those wanting some general help getting prepared and set up for IndieWebCamp Online, you can <a href="https://indieweb.org/discuss">join us in the chat</a>.
+    </div>
+  </div>
+  <div class="day">
+    <div class="header orange-bkg">
+      Saturday, March 14<br/>
+      <span class="featured">Learn, Share, Discuss!</span>
+    </div>
+    <div class="summary">
+      Day 1 starts with introductions, demos of personal sites, a review of the IndieWeb community and development building blocks, then BarCamp-style brainstorming and discussion sessions.
+    </div>
+    <div class="details">
+      <ul>
+       <!-- <li><span class="time">9:00</span> Doors open, coffee, and breakfast!</li> -->
+       <li><span class="time"><a href="https://timee.io/20200314T1000?d=15&tl=Welcome">10:00</a></span> Welcome</li>
+       <li><span class="time"><a href="https://timee.io/20200314T1015?d=15&tl=Keynote%201%3A%20Kevin%20Feeney%2C%20CEO%20of%20TerminusDB%20-%20Databases%20Must%20Be%20Decentralised%20Or%20We%20Will%20Never%20Be%20Free">10:15</a></span> Keynote 1: Kevin Feeney, CEO of TerminusDB - Databases Must Be Decentralised Or We Will Never Be Free</li>
+       <li><span class="time"><a href="https://timee.io/20200314T1030?d=15&tl=Keynote%202%3A%20Rosemary%20Orchard%2C%20Developer%2C%20Technical%20University%20of%20Vienna%20-%20Introduction%20to%20the%20IndieWeb">10:30</a></span> Keynote 2: Rosemary Orchard, Developer, Technical University of Vienna - Introduction to the IndieWeb</li>
+       <li><span class="time"><a href="https://timee.io/20200314T1045?d=45&tl=Personal%20site%20demos">10:45</a></span> Personal site demos</li>
+       <li><span class="time"><a href="https://timee.io/20200314T1130?d=30&tl=Session%20proposals%20%26amp%3B%20scheduling">11:30</a></span> <a href="https://indieweb.org/session_facilitating">Session proposals &amp; scheduling</a></li>
+       <li><span class="time"><a href="https://timee.io/20200314T1200?d=60&tl=Lunch%20or%20break">12:00</a></span> Lunch or break</li>
+       <li><span class="time"><a href="https://timee.io/20200314T1300?d=105&tl=Sessions%20(45min)">13:00</a></span> <a href="https://indieweb.org/2020/London/Schedule">Sessions</a> (45min)</li>
+       <li><span class="time"><a href="https://timee.io/20200314T1710?d=10&tl=Day%202%20preview">17:10</a></span> Day 2 preview</li>
+      </ul>
+    </div>
+  </div>
+  <div class="day">
+    <div class="header red-bkg">
+      Sunday, March 15<br/>
+      <span class="featured">Create, Hack, Demo!</span>
+    </div>
+    <div class="summary">
+      Day 2 make things on and for your personal site! Collaborate with others or work on your own to improve at least one thing on your personal site, no matter how small or how epic.
+    </div>
+    <div class="details">
+      <ul>
+       <li><span class="time"><a href="https://timee.io/20200315T1000?d=30&tl=Projects%20Kick-off">10:00</a></span> Projects Kick-off</li>
+       <li><span class="time"><a href="https://timee.io/20200315T1030?d=360&tl=Projects%20time">10:30</a></span> Projects time</li>
+       <li><span class="time"><a href="https://timee.io/20200315T1630?d=60&tl=Demos">16:30</a></span> Demos</li>
+       <li><span class="time"><a href="https://timee.io/20200315T1730?d=5&tl=Camp%20closed!">17:30</a></span> Camp closed!</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<h3 class="ui header" id="keynotes">Keynotes</h3>
+<div class="keynote-speakers">
+  <div class="speaker">
+    <a href="https://github.com/kevinchekovfeeney"><img src="/images/kevinfeeney.jpg" /></a>
+    <p class="name">Kevin&nbsp;Feeney</p>
+    <p class="affliation">CEO <br/>TerminusDB</p>
+    <p class="role">Databases Must Be Decentralised Or We Will Never Be Free</p>
+  </div>
+  <div class="speaker">
+    <a href="https://rosemaryorchard.com/"><img src="/images/rose.jpg" /></a>
+    <p class="name">Rosemary&nbsp;Orchard</p>
+    <p class="affliation">Developer <br/>Technical&nbsp;University of Vienna</p>
+    <p class="role">Introduction to the IndieWeb</p>
+  </div>
+</div>
+
+<h3 class="ui header" id="organizers">Organizers</h3>
+<div class="keynote-speakers">
+  <div class="speaker">
+    <a href="https://cheuk.dev/"><img src="/images/cheuk.jpg" /></a>
+    <p class="name">Cheuk&nbsp;Ting&nbsp;Ho</p>
+  </div>
+  <div class="speaker">
+    <a href="https://calumryan.com/"><img src="/images/calum.jpg" /></a>
+    <p class="name">Calum&nbsp;Ryan</p>
+  </div>
+  <div class="speaker">
+    <a href="https://ohhelloana.blog/"><img src="/images/ana.jpg" /></a>
+    <p class="name">Ana&nbsp;Rodrigues</p>
+  </div>
+</div>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment orange-bkg" id="social-media-section">
+    <div class="ui text container">
+      <div style="font-size: 2em; text-align: center;" class="carrot-white">
+        #indiewebcamp
+      </div>
+      <div style="font-size: 4em; text-align: center;" class="social-media-icons">
+        <a href="https://indieweb.org"><i class="ui attach icon"></i></a>
+        <a href="https://twitter.com/indiewebcamp"><i class="ui twitter icon"></i></a>
+        <a href="https://www.facebook.com/indiewebcamp/"><i class="ui facebook icon"></i></a>
+      </div>
+    </div>
+  </div>
+
+
+  <!--<div class="ui vertical stripe segment nopadding" style="border-bottom: 0;" id="location">
+    <div id="map"></div>
+  </div>-->
+
+
+
+  <div class="ui vertical stripe segment" id="add-info">
+    <div class="ui text container">
+      <h3 class="ui header">Addtional Information</h3>
+      <!--
+<div style="border: 1px ##f4b058 solid; background: #ffd9a8; border-radius: 8px; padding: 12px; margin-bottom: 2em;">
+  Travel assistance applications are now closed, and all applicants have been notified. Thanks to everyone who submitted an application! Please see our <a href="https://indieweb.org/2019#Remote_Participation">remote particiation</a> options if you are not able to attend in person.
+</div>
+-->
+
+<p>For addtional information please visit 
+  the <a href="https://indieweb.org/2020/London" target="_blank">IndieWebCamp London wiki page</a>.</p>
+    </div>
+  </div>
+
+
+
+  <div class="ui vertical stripe segment" id="sponsors">
+    <div class="ui text container">
+      <h3 class="ui header">Sponsors</h3>
+      <!--<p>Special thanks to our sponsors who make it possible to provide food and space for the IndieWebCamp</p>-->
+
+<ul>
+<!--  <li>
+    <span class="logo">
+      <a href="https://www.digitalharbor.org/"><img src="https://indieweb.org/sponsor-logos/full/digital-harbor-foundation-logo.png" style="width: 130px;"/></a>
+    </span>
+    <span class="description"><a href="https://www.digitalharbor.org/">The Digital Harbor Foundation</a> is dedicated to fostering learning, creativity, productivity, and community through education. In 2013 we transformed a closed-down rec center in Baltimore City into a vibrant Tech Center for youth.</span>
+  </li>-->
+  <li>
+    <span class="logo">
+      <a href="https://terminusdb.com/"><img src="https://indieweb.org/images/d/d2/terminusdb-logo.png" style="width: 90px;"/></a>
+    </span>
+    <span class="description"><a href="https://terminusdb.com/">TerminusDB</a> is a database built for data people. Terminus is a model driven graph database designed specifically for the web-age.</span>
+  </li>
+  <li>
+    <span class="logo">
+      <a href="https://developer.microsoft.com/en-gb/reactor/"><img src="https://indieweb.org/images/2/23/reactor-logo.png" style="width: 90px;"/></a>
+    </span>
+    <span class="description">In the heart of London's tech zone, <a href="https://developer.microsoft.com/en-gb/reactor/Location/London">the London Reactor</a> is a hub for all things developer and startup. 70 Wilson Street boasts an impressive and flexible event space and is home to the Microsoft for Startups program.</span>
+  </li>
+  <li>
+    <span class="logo">
+      <a href="http://stickermule.com/supports/indieweb20-sponsorship"><img src="https://indieweb.org/images/b/b1/stickermule-logo.png" style="width: 90px;"/></a>
+    </span>
+    <span class="description"><a href="http://stickermule.com/supports/indieweb20-sponsorship">Sticker Mule</a> is the fastest and easiest way to buy custom printed products.</span>
+  </li>
+</ul>
+
+
+<h4 class="ui header">How to Sponsor</h4>
+<p>We would be thrilled to list you as a sponsor! See our sponsorship prospectus for details, or <a href="https://opencollective.com/indieweb">become a monthly supporter</a>.</p>
+<a class="ui button" href="https://indiewebcamp.com/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Download Sponsorship Prospectus (PDF)</a>
+    </div>
+  </div>
+
+
+
+  <div class="ui inverted vertical footer segment gold-bkg">
+    <div class="ui container">
+      <p>IndieWebCamp London &bull; Mar 14-15, 2020 &bull; Online only</p>
+      <ul>
+        <li><a href="https://indieweb.org/2020/London">IndieWebCamp London wiki page</a></li>
+        <li><a href="https://indieweb.org/code-of-conduct">Code of Conduct</a></li>
+        <li><a href="https://indieweb.org/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Sponsorship Prospectus</a> (PDF)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+var map = L.map('map', {
+  scrollWheelZoom: false,
+  center: [51.52182,-0.08467],
+  zoom: 13
+});
+
+var layer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+});
+map.addLayer(layer);
+
+var marker = L.marker([51.52182,-0.08467]).addTo(map);
+marker.bindPopup("<b>The Microsoft Reactor London</b><br/>70 Wilson Street<br/>London, EC2A 2DB, UK.").openPopup();
+
+// var marker2 = L.marker([45.526159, -122.675330]).addTo(map);
+// marker2.bindPopup("<b>Pints</b><br/>412 NW 5th Ave.<br/>Portland, Oregon");
+
+// $(function(){
+//   $(".popup").popup();
+// });
+
+</script>
+</body>
+</html>

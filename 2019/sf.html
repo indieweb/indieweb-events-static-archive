@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+  <title>IndieWebCamp San Francisco 2019 - San Francisco, CA</title>
+
+
+  <link rel="stylesheet" type="text/css" href="/semantic/semantic.min.css">
+  <link rel="stylesheet" type="text/css" href="/assets/icomoon/style.css">
+  <link rel="stylesheet" type="text/css" href="/assets/styles.css?2">
+  <link rel="stylesheet" href="/assets/leaflet/leaflet.css" />
+  <script src="/assets/jquery-3.7.1.min.js"></script>
+  <script src="/semantic/semantic.min.js"></script>
+  <script src="/assets/leaflet/leaflet.js"></script>
+
+  <meta property="og:url" content="https://2019.indieweb.org/sf">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IndieWebCamp San Francisco - December 7-8, 2019 - San Francisco, CA">
+  <meta property="og:description" content="IndieWebCamp San Francisco is a two day workshop for creatives who want to discuss, brainstorm, or hack on any and all independent, distribute, local, offline, indieweb technologies for practical usable open web solutions to real world problems and social media.">
+  <meta property="og:image" content="https://2019.indieweb.org/images/mozilla-sf.jpg">
+
+  <script>
+  $(document)
+    .ready(function() {
+
+      // fix menu when passed
+      $('.masthead')
+        .visibility({
+          once: false,
+          onBottomPassed: function() {
+            $('.fixed.menu').transition('fade in');
+          },
+          onBottomPassedReverse: function() {
+            $('.fixed.menu').transition('fade out');
+          }
+        })
+      ;
+
+      // create sidebar and attach to menu open
+      $('.ui.sidebar')
+        .sidebar('attach events', '.toc.item')
+      ;
+
+    })
+  ;
+  </script>
+  <style>
+    body.show-banner {
+      padding-top: 40px !important;
+    }
+    body.show-banner .top.menu {
+      top: 40px;
+    }
+  </style>
+</head>
+<body class="h-event -show-banner">
+
+<!--
+<div style="display: block; position: fixed; top: 0; height: 40px; width: 100%; background: #E63630; text-align: center; z-index: 1000; color: white;">
+  <div style="padding: 10px;">
+    New: <a href="https://aaronparecki.com/2018/06/23/5/indieweb-summit" style="color: white; font-style: bold; text-decoration: underline;">Final details for IndieWeb Summit!</a>
+  </div>
+</div>
+-->
+
+<!-- Following Menu -->
+<div class="ui large top fixed hidden menu">
+  <div class="ui container">
+        <a class="active item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+<!--
+    <div class="right menu">
+      <div class="item">
+        <a class="ui primary button">Sign Up</a>
+      </div>
+    </div>
+ -->
+  </div>
+</div>
+
+<!-- Sidebar Menu -->
+<div class="ui vertical inverted sidebar menu">
+      <a class="active item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+</div>
+
+
+<!-- Page Contents -->
+<div class="pusher">
+  <div class="ui inverted vertical masthead center aligned segment gold-bkg">
+
+    <div class="ui container">
+      <div class="ui large secondary inverted pointing menu">
+        <a class="toc item">
+          <i class="sidebar icon"></i>
+        </a>
+            <a class="active item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+      </div>
+    </div>
+
+    <div class="ui text container event-header">
+
+      <h1 class="ui inverted header p-name">
+        IndieWebCamp San Francisco      </h1>
+
+      <h2>December 7-8, 2019</h2>
+      <h2>San Francisco, CA</h2>
+
+
+      <p class="summary p-summary">IndieWebCamp San Francisco is a two day workshop for creatives who want to discuss, brainstorm, or hack on any and all independent, distribute, local, offline, indieweb technologies for practical usable open web solutions to real world problems and social media.</p>
+
+    </div>
+
+  </div>
+
+<!--
+  <div class="ui vertical stripe segment" id="register">
+    <div class="ui text container">
+      <h3 class="ui header">Register</h3>
+
+      <p>Tickets are $10 or free and include refreshments!</p>
+
+
+
+    </div>
+  </div>
+-->
+  <div class="ui vertical stripe segment" id="code-of-conduct">
+    <div class="ui text container">
+      <h3 class="ui header">Code of Conduct</h3>
+      <p>All participants are expected to follow the
+        <a href="https://indieweb.org/code-of-conduct">IndieWeb Code of Conduct</a>
+        and the
+        <a href="https://www.mozilla.org/en-US/about/governance/policies/participation/">Mozilla Community Participation Guidelines</a>.
+        We take this seriously, and by attending IndieWeb Summit you agree to do the same.</p>
+      <p>Need help? You can reach the IndieWeb Code of Conduct responders through the email below.
+        Responders will be monitoring this email address throughout the event.</p>
+      <ul>
+        <li><a href="mailto:conduct@2019.indieweb.org">conduct@2019.indieweb.org</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ui vertical stripe segment h-feed" id="rsvps">
+    <div class="ui text container">
+      <h3 class="ui header" id="registrations-rsvps">Registrations</h3><div class="rsvps">          <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/sf/156219e99b8ee09f5807437dc0d53a20.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  james foley                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://orangemoose.com">                <img src="https://2019.indieweb.org/img/sf/f866439f4e642dd4a8df2abd1f8e1071.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://orangemoose.com" class="p-name u-url">                  David Bryant                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://andigalpern.com">                <img src="https://2019.indieweb.org/img/sf/c82c6e3e77c73f35003c5f2d28927bfb.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://andigalpern.com" class="p-name u-url">                  Andi Galpern                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://tantek.com/">                <img src="https://2019.indieweb.org/img/sf/200fbac7724a60992aa74d4ef21f5dfd.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://tantek.com/" class="p-name u-url">                  Tantek Çelik                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://erilezerel.com">                <img src="https://2019.indieweb.org/img/sf/a9df87f68d438557c4753c2df7375803.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://erilezerel.com" class="p-name u-url">                  Eril Ezerel                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://metafluff.com">                <img src="https://2019.indieweb.org/img/sf/16de8554bd4d2ec03c1c009935ea61c9.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://metafluff.com" class="p-name u-url">                  dietrich ayala                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://bradleyallen.info">                <img src="https://2019.indieweb.org/img/sf/0b259f7f6fee684c74629b2858712f2e.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://bradleyallen.info" class="p-name u-url">                  Bradley Allen                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://twitter.com/generativist">                <img src="https://2019.indieweb.org/img/sf/9ca3814e06f99f090706655e0256f58d.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://twitter.com/generativist" class="p-name u-url">                  John Nelson                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://adactio.com">                <img src="https://2019.indieweb.org/img/sf/5ad82c5ba0264363974af89deb743c20.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://adactio.com" class="p-name u-url">                  Jeremy Keith                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://danfinlay.com">                <img src="https://2019.indieweb.org/img/sf/ff813b620b0efc0ec546e29e21dac988.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://danfinlay.com" class="p-name u-url">                  Dan Finlay                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://jensimmons.com">                <img src="https://2019.indieweb.org/img/sf/b76f5462fb3f0a93e8bda320232088bf.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://jensimmons.com" class="p-name u-url">                  Jen Simmons                </a>              </div>
+            </div>
+          </div>
+          <div class="rsvp">
+        <div class="profile-info">
+          and 2 private registrations
+        </div>
+      </div></div><div style="clear:both;"></div><h3 class="ui header" id="remote-participants-rsvps">Remote Participants</h3><div class="rsvps">          <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://www.allaboutgeorge.com">                <img src="https://2019.indieweb.org/img/sf/5060d79d884a0dca453d05dacf4f522c.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://www.allaboutgeorge.com" class="p-name u-url">                  George Kelly                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://sia.codes/">                <img src="https://2019.indieweb.org/img/sf/6e0ba5b45dafe063b98db2a1d5391433.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://sia.codes/" class="p-name u-url">                  Sia Karamalegos                </a>              </div>
+            </div>
+          </div>
+          <div class="rsvp">
+        <div class="profile-info">
+          and 1 private registrations
+        </div>
+      </div></div><div style="clear:both;"></div>
+      <h3 class="ui header" id="indie-rsvps">Indie RSVPs</h3>
+
+      <p>See <a href="https://indieweb.org/RSVP">indieweb.org/RSVP</a> for instructions on how to create an RSVP post. Once you've created the RSVP post which links to this page, send a Webmention and you'll appear below! Please make sure to still register for a ticket above though!</p>
+
+      <div class="rsvps">
+  <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://david.shanske.com/author/dshanske/"><img src="/img/sf/ebc080095ae171ca1d4f06b43576484c.png" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://david.shanske.com/author/dshanske/" class="p-name u-url">David Shanske</a>
+      </div>
+      <div class="permalink"><a href="https://david.shanske.com/2019/10/24/3008/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://tantek.com/2019/336/t2/hosting-indiewebcamp-sf"><img src="/img/sf/f53a1614fca332f2360ef1cbf85539c6.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://tantek.com/2019/336/t2/hosting-indiewebcamp-sf" class="p-name">Tantek</a>
+      </div>
+      <div class="permalink"><a href="https://tantek.com/2019/336/t2/hosting-indiewebcamp-sf">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://gregorlove.com/"><img src="/img/sf/34eef60e5298653001c4b1ed5c1522c1.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://gregorlove.com/" class="p-name u-url">gRegor Morrill</a>
+      </div>
+      <div class="permalink"><a href="https://gregorlove.com/2019/12/im-attending-indiewebcamp-sf/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://v2.jacky.wtf//post/63ca718c-a67c-4756-b971-97cc82209a06"><img src="/assets/no-photo.png" width="48" height="48" class="photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://v2.jacky.wtf//post/63ca718c-a67c-4756-b971-97cc82209a06">v2.jacky.wtf</a>
+      </div>
+      <div class="permalink"><a href="https://v2.jacky.wtf//post/63ca718c-a67c-4756-b971-97cc82209a06">permalink</a></div>
+    </div>
+  </div>
+  </div>
+<div style="clear:both;"></div>
+
+    </div>
+  </div>
+
+
+
+  <div class="ui vertical stripe segment" id="schedule">
+    <div class="ui text container">
+      <h3 class="ui header">Schedule</h3>
+      <p>
+  <i class="calendar icon"></i> <time class="dt-start" datetime="2019-12-07">December 7</time>-<time class="dt-end" datetime="2019-12-08">8</time>, 2019<br/>
+  <i class="marker icon"></i> <span class="h-card p-location"><span class="p-name">Mozilla San Francisco</span>, <span class="p-street-address">2 Harrison St</span>, <span class="p-locality">San Francisco</span>, <span class="p-region">California</span></span>
+</p>
+
+<div class="schedule-grid">
+  <div class="day">
+    <div class="header orange-bkg">
+      Saturday, December 7<br/>
+      <span class="featured">Learn, Share, Discuss!</span>
+    </div>
+    <div class="summary">
+      Day 1 is about discussing in a BarCamp-like environment. Bring a topic you'd like to discuss or join in on topics as they are added to the board.
+    </div>
+    <div class="details">
+      <ul>
+       <li><span class="time">9:00</span> Organizer setup</li>
+       <li><span class="time">9:30</span> Doors Open</li>
+       <li><span class="time">10:00</span> Introduction</li>
+       <li><span class="time">10:15</span> Opening Keynote</li>
+       <li><span class="time">10:30</span> Lightning Intros and Demos</li>
+       <li><span class="time">11:00</span> <a href="https://indieweb.org/session_facilitating">Session Planning</a></li>
+       <li><span class="time">12:00</span> Group photo &amp; lunch break</li>
+       <li><span class="time">13:30</span> Sessions</li>
+       <li><span class="time">18:00</span> End of sessions for Day 1</li>
+      </ul>
+    </div>
+  </div>
+  <div class="day">
+    <div class="header red-bkg">
+      Sunday, December 8<br/>
+      <span class="featured">Create, Hack, Demo!</span>
+    </div>
+    <div class="summary">
+      Day 2 is about implementing what we discussed. Work with others or on your own. We'll have demos at the end of the day to see what everyone worked on!
+    </div>
+    <div class="details">
+      <ul>
+       <li><span class="time">9:00</span> Organizer setup</li>
+       <li><span class="time">9:30</span> Doors Open</li>
+       <li><span class="time">10:00</span> Day 2 kick-off</li>
+       <li><span class="time">12:00</span> Lunch</li>
+       <li><span class="time">13:37</span> Demos!</li>
+       <li><span class="time">14:00</span> Clean-up</li>
+       <li><span class="time">14:15</span> Camp closed</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<br/>
+
+<p>Schedule is subject to change. View the <a href="https://indieweb.org/2019/SF/Schedule">full schedule grid</a> on the IndieWeb wiki for the latest updates.</p>
+
+<br/>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment orange-bkg" id="social-media-section">
+    <div class="ui text container">
+      <div style="font-size: 2em; text-align: center;" class="carrot-white">
+        #indiewebcamp
+      </div>
+      <div style="font-size: 4em; text-align: center;" class="social-media-icons">
+        <a href="https://indieweb.org"><i class="ui attach icon"></i></a>
+        <a href="https://twitter.com/indiewebcamp"><i class="ui twitter icon"></i></a>
+        <a href="https://www.facebook.com/indiewebcamp/"><i class="ui facebook icon"></i></a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment nopadding" style="border-bottom: 0;" id="location">
+    <div id="map"></div>
+  </div>
+
+
+  <!--
+  <div class="ui vertical stripe segment" id="travel-assistance">
+    <div class="ui text container">
+      <h3 class="ui header">Travel Assistance</h3>
+          </div>
+  </div>
+  -->
+
+  <div class="ui vertical stripe segment" id="sponsors">
+    <div class="ui text container">
+      <h3 class="ui header">Sponsors</h3>
+      <!--<p>Special thanks to our sponsors who make it possible to provide food and space for the IndieWebCamp</p>-->
+
+<ul>
+   <li>
+    <span class="logo">
+      <a href="https://www.mozilla.org/"><img src="https://indieweb.org/sponsor-logos/full/mozilla-logo.png" style="max-width: 250px"></a>
+    </span>
+    <span class="description"><a href="https://www.mozilla.org/">Mozilla</a> is the not-for-profit behind the lightning fast Firefox browser. We put people over profit to give everyone more power online.</span>
+  </li>
+</ul>
+
+
+<h4 class="ui header">How to Sponsor</h4>
+<p>We would be thrilled to list you as a sponsor! See our sponsorship prospectus for details, or <a href="https://opencollective.com/indieweb">become a monthly supporter</a>.</p>
+<a class="ui button" href="https://indiewebcamp.com/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Download Sponsorship Prospectus (PDF)</a>
+
+    </div>
+  </div>
+
+  <div class="ui inverted vertical footer segment gold-bkg">
+    <div class="ui container">
+      <p>IndieWebCamp San Francisco &bull; December 7-8, 2019 &bull; San Francisco, CA</p>
+      <ul>
+        <li><a href="https://indieweb.org/">IndieWebCamp Home Page</a></li>
+        <li><a href="https://indieweb.org/code-of-conduct">IndieWeb Code of Conduct</a></li>
+        <li><a href="https://indieweb.org/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Sponsorship Prospectus</a> (PDF)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+var map = L.map('map', {
+  scrollWheelZoom: false,
+  center: [37.789524, -122.389084],
+  zoom: 17
+});
+
+var layer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+});
+map.addLayer(layer);
+
+var marker2 = L.marker([37.789524, -122.389084]).addTo(map);
+marker2.bindPopup("<b>Mozilla SF</b><br/>2 Harrison St<br/>San Francisco, CA");
+
+$(function(){
+  $(".popup").popup();
+});
+
+</script>
+</body>
+</html>

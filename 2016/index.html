@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+  <title>IndieWeb Summit 2016 - Portland, Oregon</title>
+
+
+  <link rel="stylesheet" type="text/css" href="/semantic/semantic.min.css">
+  <link rel="stylesheet" type="text/css" href="/assets/icomoon/style.css">
+  <link rel="stylesheet" type="text/css" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/leaflet/leaflet.css" />
+  <script src="/assets/jquery-2.2.0.min.js"></script>
+  <script src="/semantic/semantic.min.js"></script>
+  <script src="/assets/leaflet/leaflet.js"></script>
+
+  <meta property="og:url" content="http://2016.indieweb.org/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IndieWeb Summit - June 3-5, 2016 - Portland, Oregon">
+  <meta property="og:description" content="The sixth annual gathering for independent web creators of all kinds, from graphic artists, to designers, UX engineers, coders, hackers, to share ideas, actively work on creating for their own personal websites, and build upon each others creations.">
+  <meta property="og:image" content="http://2016.indieweb.org/assets/2014-indieweb-movement.jpg">
+
+  <script>
+  $(document)
+    .ready(function() {
+
+      // fix menu when passed
+      $('.masthead')
+        .visibility({
+          once: false,
+          onBottomPassed: function() {
+            $('.fixed.menu').transition('fade in');
+          },
+          onBottomPassedReverse: function() {
+            $('.fixed.menu').transition('fade out');
+          }
+        })
+      ;
+
+      // create sidebar and attach to menu open
+      $('.ui.sidebar')
+        .sidebar('attach events', '.toc.item')
+      ;
+
+    })
+  ;
+  </script>
+</head>
+<body class="h-event">
+
+<!-- Following Menu -->
+<div class="ui large top fixed hidden menu">
+  <div class="ui container">
+    <a class="active item" href="#about">About</a>
+<a class="item" href="#register">Register</a>
+<a class="item" href="#schedule">Schedule</a>
+<a class="item" href="#location">Location</a>
+<a class="item" href="#travel-assistance">Travel Assistance</a>
+<a class="item" href="#sponsors">Sponsors</a>
+<!--     
+    <div class="right menu">
+      <div class="item">
+        <a class="ui primary button">Sign Up</a>
+      </div>
+    </div>
+ -->
+  </div>
+</div>
+
+<!-- Sidebar Menu -->
+<div class="ui vertical inverted sidebar menu">
+  <a class="active item" href="#about">About</a>
+<a class="item" href="#register">Register</a>
+<a class="item" href="#schedule">Schedule</a>
+<a class="item" href="#location">Location</a>
+<a class="item" href="#travel-assistance">Travel Assistance</a>
+<a class="item" href="#sponsors">Sponsors</a>
+</div>
+
+
+<!-- Page Contents -->
+<div class="pusher">
+  <div class="ui inverted vertical masthead center aligned segment gold-bkg">
+
+    <div class="ui container">
+      <div class="ui large secondary inverted pointing menu">
+        <a class="toc item">
+          <i class="sidebar icon"></i>
+        </a>
+        <a class="active item" href="#about">About</a>
+<a class="item" href="#register">Register</a>
+<a class="item" href="#schedule">Schedule</a>
+<a class="item" href="#location">Location</a>
+<a class="item" href="#travel-assistance">Travel Assistance</a>
+<a class="item" href="#sponsors">Sponsors</a>
+      </div>
+    </div>
+
+    <div class="ui text container event-header">
+
+      <h1 class="ui inverted header p-name">
+        IndieWeb Summit
+      </h1>
+
+      <h2>June 3-5, 2016</h2>
+      <h2>Portland, Oregon</h2>
+
+
+      <p class="summary">The sixth annual gathering for independent web creators of all kinds, from graphic artists, to designers, UX engineers, coders, hackers, to share ideas, actively work on creating for their own personal websites, and build upon each others creations.</p>
+
+    </div>
+
+  </div>
+
+
+  <div class="ui vertical stripe segment" id="register">
+    <div class="ui text container">
+      <h3 class="ui header">Register</h3>
+
+
+      <br>
+      <p>If you have a website already, you can register for the free "Indie RSVP" ticket by posting an RSVP on your own site!</p>
+      <p>See <a href="https://indiewebcamp.com/RSVP">indiewebcamp.com/RSVP</a> for instructions on how to create an RSVP post. Once you've created the RSVP post which links to this page, send a Webmention and you'll appear below!</p>
+
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment" id="rsvps">
+    <div class="ui text container">
+      <h3 class="ui header">Indie RSVPs</h3>
+
+      <p>The people below have RSVP'd to IndieWeb Summit by posting an RSVP post on their own website, and sending a Webmention to this event.</p>
+
+      <div class="rsvps">
+  <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://aaronparecki.com/">
+            <img src="/img/303cbd84a8ad1e9de4ca981356ed1cd3.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://aaronparecki.com/">
+           Aaron Parecki          </a>
+              </div>
+      <div class="permalink"><a href="https://aaronparecki.com/2016/05/01/10/indieweb-summit-rsvp">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="http://gregorlove.com/">
+            <img src="/img/be36ef5299b73d5bd5c0516f73d0584c.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="http://gregorlove.com/">
+           gRegor Morrill          </a>
+              </div>
+      <div class="permalink"><a href="http://gregorlove.com/2016/05/im-attending-indieweb-summit-2016/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://kylewm.com">
+            <img src="/img/afb0423a250be259c637b882139e71a2.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://kylewm.com">
+           Kyle Mahan          </a>
+              </div>
+      <div class="permalink"><a href="https://kylewm.com/2016/05/i-am-going-to-indieweb-summit-2016-in-pdx-can-t-wait">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="http://veganstraightedge.com/">
+            <img src="/img/6ffab83440be2b5c2b83ccb34f3ceffa.svg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="http://veganstraightedge.com/">
+           Shane Becker          </a>
+              </div>
+      <div class="permalink"><a href="http://veganstraightedge.com/articles/2016/05/02/rsvp-yes-to-indieweb-summit">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="http://tantek.com/">
+            <img src="/img/99af67d54c62a8b4a4dcb11c3ed90e91.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="http://tantek.com/">
+           Tantek Çelik          </a>
+              </div>
+      <div class="permalink"><a href="http://tantek.com/2016/126/t3/going-to-indieweb-summit">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+              <img src="/assets/no-photo.png" width="48" class="photo">
+          </div>
+    <div class="profile-info">
+      <div>
+              </div>
+      <div class="permalink"><a href="http://tilde.town/~vilmibm/index.html">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="http://notenoughneon.com">
+            <img src="/img/418dc0d58edc87d10783314200a7bb2f.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="http://notenoughneon.com">
+           Emma Kuo          </a>
+              </div>
+      <div class="permalink"><a href="http://notenoughneon.com/2016/5/6/3">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="http://rhiaro.co.uk/about#me">
+            <img src="/img/be82ab3faea35453eb0b9d114dc438a1.png" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="http://rhiaro.co.uk/about#me">
+           Amy Guy          </a>
+              </div>
+      <div class="permalink"><a href="http://rhiaro.co.uk/2016/05/indieweb-summit">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="http://cassie.wtf/known/profile/cassie">
+            <img src="/img/f42fceb3e7a658928c8d9050540057ec.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="http://cassie.wtf/known/profile/cassie">
+           cassie          </a>
+              </div>
+      <div class="permalink"><a href="http://cassie.wtf/known/2016/untitled">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://willnorris.com/">
+            <img src="/img/d09764cd7e4d1a7f1ea89b72f08db126.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://willnorris.com/">
+           Will Norris          </a>
+              </div>
+      <div class="permalink"><a href="https://willnorris.com/2016/05/indieweb-summit">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="http://known.kevinmarks.com/profile/kevinmarks">
+            <img src="/img/dd1ed34cdfdcc79ab8fa63361d9e4893.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="http://known.kevinmarks.com/profile/kevinmarks">
+           Kevin Marks          </a>
+              </div>
+      <div class="permalink"><a href="http://known.kevinmarks.com/2016/yes-im-going-to-remote-attend-indiewebcamp-summit-2016">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://jeena.net/">
+            <img src="/img/3b45f0629adc93cfa67d8e6bc99b6d7d.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://jeena.net/">
+           Jeena          </a>
+              </div>
+      <div class="permalink"><a href="https://jeena.net/comments/690">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+              <img src="/assets/no-photo.png" width="48" class="photo">
+          </div>
+    <div class="profile-info">
+      <div>
+              </div>
+      <div class="permalink"><a href="http://eric.pdxhub.org/events/2016-06-04-indieweb-summit">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://scottgruber.me">
+            <img src="/img/12cff2bc8e085871092f949b8469d8eb.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://scottgruber.me">
+           Scott Gruber          </a>
+              </div>
+      <div class="permalink"><a href="https://scottgruber.me/notes/indiewebcamp">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://jfrndz.com">
+            <img src="/img/31a1ac670dee41ffee92c58029f8a735.png" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://jfrndz.com">
+           Jesus Fernandez          </a>
+              </div>
+      <div class="permalink"><a href="https://jfrndz.com/2016/05/07/indieweb-summit-2016.html">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+              <img src="/assets/no-photo.png" width="48" class="photo">
+          </div>
+    <div class="profile-info">
+      <div>
+              </div>
+      <div class="permalink"><a href="http://herestomwiththeweather.com/2016/05/28/indieweb-2016/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="http://www.yourmom.io/author/jrondeau/">
+            <img src="/img/7ff2533b0caab16f36fb974b46812f73.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="http://www.yourmom.io/author/jrondeau/">
+           Bradamante          </a>
+              </div>
+      <div class="permalink"><a href="http://www.yourmom.io/2016/05/162/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="http://stream.boffosocko.com/profile/chrisaldrich">
+            <img src="/img/1514951fa668506bd79e42cc057fc0ca.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="http://stream.boffosocko.com/profile/chrisaldrich">
+           Chris Aldrich          </a>
+              </div>
+      <div class="permalink"><a href="http://stream.boffosocko.com/2016/yes-yes-im-going-to-remote-attend-indiewebcamp-summit-2016">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+              <img src="/assets/no-photo.png" width="48" class="photo">
+          </div>
+    <div class="profile-info">
+      <div>
+              </div>
+      <div class="permalink"><a href="http://tyler.cat/articles/indieweb-summit">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="http://www.altsalt.net/">
+            <img src="/img/b70cb3f8e03896f0ec7513fdca5f5997.png" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="http://www.altsalt.net/">
+           William Hale          </a>
+              </div>
+      <div class="permalink"><a href="http://www.altsalt.net/blog/indieweb-summit-2016-rsvp/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+              <img src="/assets/no-photo.png" width="48" class="photo">
+          </div>
+    <div class="profile-info">
+      <div>
+              </div>
+      <div class="permalink"><a href="http://xangis.com/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://david.shanske.com">
+            <img src="/img/60c4f240c4354559de56a63df940fcb1.png" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://david.shanske.com">
+           David Shanske          </a>
+              </div>
+      <div class="permalink"><a href="https://david.shanske.com/2016/06/03/indieweb-2016/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="http://werd.io/profile/benwerd">
+            <img src="/img/3179fdc47279367f7d381f60e9c83607.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="http://werd.io/profile/benwerd">
+           Ben Werdmüller          </a>
+              </div>
+      <div class="permalink"><a href="http://werd.io/2016/yes-yay">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp">
+    <div class="profile-photo">
+                        <a href="https://www.rmendes.net/profile/rick">
+            <img src="/img/3c692e64d0babd5938a04b933d5db332.jpg" width="48" class="photo">
+          </a>
+                  </div>
+    <div class="profile-info">
+      <div>
+                  <a href="https://www.rmendes.net/profile/rick">
+           Rick Mendes          </a>
+              </div>
+      <div class="permalink"><a href="https://www.rmendes.net/2016/yes-remotely-attending">permalink</a></div>
+    </div>
+  </div>
+  </div>
+<div style="clear:both;"></div>
+
+    </div>
+  </div>
+
+
+
+  <div class="ui vertical stripe segment" id="schedule">
+    <div class="ui text container">
+      <h3 class="ui header">Schedule</h3>
+      <p>
+  <i class="calendar icon"></i> <time class="dt-start" datetime="2016-06-03">June 3</time>-<time class="dt-end" datetime="2016-06-05">5</time>, 2016<br>
+  <i class="marker icon"></i> <span class="h-card p-location"><span class="p-name">Vadio</span>, <span class="p-street-address">919 SW Taylor St, Ste 300</span>, <span class="p-locality">Portland</span>, <span class="p-region">Oregon</span></span>
+</p>
+
+<div class="schedule-grid">
+  <div class="day h-event">
+    <div class="header gold-bkg">
+      <time class="dt-start" datetime="2016-06-03T19:00:00-0700">Friday, June 3</time><br>
+      <span class="featured p-name">Pre-Summit Meetup</span>
+    </div>
+    <div class="summary p-description">
+      The Pre-Summit Meetup is an informal social meetup for IndieWeb Summit participants to catch up and get to know each other before the summit.
+    </div>
+    <div class="details">
+      <ul>
+        <li><span class="time">19:00</span> <span class="featured">Pre-Summit Meetup!</span></li>
+      </ul>
+      <span class="p-location h-card"><span class="p-name">Pine Street Market</span>,<br><span class="p-street-address">126 SW 2nd St.</span></span>
+    </div>
+  </div>
+  <div class="day">
+    <div class="header orange-bkg">
+      Saturday, June 4<br>
+      <span class="featured">Keynotes &amp; Discussions</span>
+    </div>
+    <div class="summary">
+      Day 1 starts with keynotes, including major milestones, accomplishments in the past year, and demos, then BarCamp-style brainstorming and discussion sessions.
+    </div>
+    <div class="details">
+      <ul>
+        <li><span class="time">09:00</span> Doors open, badges, coffee, and breakfast!</li>
+        <li><span class="time">09:30</span> <span class="featured">State of the IndieWeb</span></li>
+        <li><span class="time">10:00</span> <span class="featured">Cutting Edge IndieWeb</span></li>
+        <li><span class="time">10:30</span> Q&amp;A and break</li>
+        <li><span class="time">11:00</span> <span class="featured">How to: Building Blocks</span></li>
+        <li><span class="time">12:00</span> Group photo &amp; Lunch</li>
+        <li><span class="time">13:00</span> Intros, demos, scheduling</li>
+        <li><span class="time">14:00</span> Sessions (45min)</li>
+        <li><span class="time">16:15</span> Last session</li>
+        <li><span class="time">17:00</span> Day 1 closing session, break, meetup later for dinner</li>
+      </ul>
+    </div>    
+  </div>
+  <div class="day">
+    <div class="header red-bkg">
+      Sunday, June 5<br>
+      <span class="featured">Create, Hack, Demo!</span>
+    </div>
+    <div class="summary">
+      Day 2 make things on and for your personal site! Collaborate with others or work on your own to improve at least one thing on your personal site, no matter how small or how epic.
+    </div>
+    <div class="details">
+      <ul>
+        <li><span class="time">09:00</span> Doors open, badges, coffee, and breakfast!</li>
+        <li><span class="time">09:30</span> <span class="featured">IndieWeb Creating:</span> <br>Open source, design, research</li>
+        <li><span class="time">10:00</span> Day 2 session scheduling</li>
+        <li><span class="time">10:30</span> Creating sessions</li>
+        <li><span class="time">12:00</span> Catered lunch</li>
+        <li><span class="time">13:00</span> Creating sessions continue</li>
+        <li><span class="time">16:00</span> Demos</li>
+        <li><span class="time">17:30</span> <span class="featured">Closing Keynote</span></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<br>
+<p>Schedule is subject to change. View the <a href="https://indiewebcamp.com/2016/Schedule">full schedule grid</a> on the IndieWebCamp wiki for the latest updates.</p>
+
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment orange-bkg" id="social-media-section">
+    <div class="ui text container">
+      <div style="font-size: 2em; text-align: center;" class="carrot-white">
+        #indiewebcamp
+      </div>
+      <div style="font-size: 4em; text-align: center;" class="social-media-icons">
+        <a href="https://indiewebcamp.com"><i class="ui attach icon"></i></a>
+        <a href="https://twitter.com/indiewebcamp"><i class="ui twitter icon"></i></a>
+        <a href="https://www.facebook.com/indiewebcamp/"><i class="ui facebook icon"></i></a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment nopadding" style="border-bottom: 0;" id="location">
+    <div id="map"></div>
+  </div>
+
+
+
+  <div class="ui vertical stripe segment" id="travel-assistance">
+    <div class="ui text container">
+      <h3 class="ui header">Travel Assistance</h3>
+      <p>The IndieWeb community is building the foundation of a web controlled by individuals for themselves. It's crucial to have independent web creators from all backgrounds at IndieWeb Summit to have a rich discussion and build cool things.</p>
+
+<p>If you are a member of a group that is typically underrepresented (e.g. if you are not hetero, white, cis and male), and otherwise could not afford to travel to IndieWeb Summit on your own, an anonymous donor has established a $1000 fund to assist individuals from underrepresented backgrounds with travel and/or lodging costs for the Indieweb Summit in Portland.</p>
+
+<p>If you think that you could benefit from this fund, please <a href="https://goo.gl/forms/ME7ss6idRB">apply here</a>. You needn't be an IndieWeb expert or master hacker, just an excited participant willing to share and learn.</p>
+
+<p class="smaller">If you would like to contribute to this fund so that we can provide assistance to more individuals from a diverse background, please contact <a href="mailto:aaron@parecki.com">Aaron Parecki</a>.</p>
+    </div>
+  </div>
+
+
+
+  <div class="ui vertical stripe segment" id="sponsors">
+    <div class="ui text container">
+      <h3 class="ui header">Sponsors</h3>
+      <p>Special thanks to our sponsors who make it possible to provide food and space for the IndieWeb Summit</p>
+
+<ul>
+  <li>
+    <span class="logo">
+      <a href="http://nlnet.nl/"><img src="https://indiewebcamp.com/sponsor-logos/full/nlnet-logo.png"></a>
+    </span>
+    <span class="description"><a href="http://nlnet.nl/">NLNet Foundation</a> supports organizations and people that contribute to an open information society, and protects users and developers against software patents.</span>
+  </li>
+  <li>
+    <span class="logo">
+      <a href="http://vadio.com/"><img src="https://indiewebcamp.com/sponsor-logos/full/vadio-logo.png"></a>
+    </span>
+    <span class="description"><a href="http://vadio.com/">Vadio</a> is graciously hosting the 2016 event in Portland.</span>
+  </li>
+  <li>
+    <span class="logo">
+      <a href="http://sovrn.com/"><img src="https://indiewebcamp.com/sponsor-logos/full/sovrn-logo.png"></a>
+    </span>
+    <span class="description"></span>
+  </li>
+  <li>
+    <span class="logo">
+      <a href="https://brid.gy/"><img src="https://indiewebcamp.com/sponsor-logos/full/bridgy-logo.png"></a>
+    </span>
+    <span class="description"><a href="https://brid.gy/">Bridgy</a> is an open source project and proxy that implements backfeed as a service. Bridgy sends webmentions for comments, likes, etc. on Facebook, Twitter, Google+, and Instagram.</span>
+  </li>
+  <li>
+    <span class="logo">
+      <a href="https://mozilla.org"><img src="https://indiewebcamp.com/sponsor-logos/full/mozilla-logo.png"></a>
+    </span>
+    <span class="description"></span>
+  </li>
+</ul>
+
+
+<h4 class="ui header">How to Sponsor</h4>
+<a class="ui button" href="https://indiewebcamp.com/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Download Sponsorship Prospectus (PDF)</a>
+
+    </div>
+  </div>
+
+
+
+  <div class="ui inverted vertical footer segment gold-bkg">
+    <div class="ui container">
+      <p>IndieWeb Summit &bull; June 3-5, 2016 &bull; Portland, Oregon</p>
+      <ul>
+        <li><a href="https://indiewebcamp.com/">IndieWebCamp Home Page</a></li>
+        <li><a href="https://indiewebcamp.com/2016">2016 Summit Details</a></li>
+        <li><a href="https://indiewebcamp.com/code-of-conduct">Code of Conduct</a></li>
+        <li><a href="https://indiewebcamp.com/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Sponsorship Prospectus</a> (PDF)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+var map = L.map('map', {
+  scrollWheelZoom: false,
+  center: [45.518616, -122.682158],
+  zoom: 13
+});
+
+var tileProtocol = (window.location.protocol !== 'https:') ? 'http:' : 'https:';
+var layer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+});
+map.addLayer(layer);
+
+var marker = L.marker([45.518616, -122.682158]).addTo(map);
+marker.bindPopup("<b>Vadio</b><br>919 SW Taylor St.<br>Portland, Oregon").openPopup();
+
+var marker2 = L.marker([45.526159, -122.675330]).addTo(map);
+marker2.bindPopup("<b>Pints</b><br>412 NW 5th Ave.<br>Portland, Oregon");
+
+$(function(){
+  $(".popup").popup();
+});
+
+</script>
+</body>
+</html>

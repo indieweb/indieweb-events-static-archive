@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+  <title>IndieWebCamp NYC 2019 - New York City, NY</title>
+
+
+  <link rel="stylesheet" type="text/css" href="/semantic/semantic.min.css">
+  <link rel="stylesheet" type="text/css" href="/assets/icomoon/style.css">
+  <link rel="stylesheet" type="text/css" href="/assets/styles.css?2">
+  <link rel="stylesheet" href="/assets/leaflet/leaflet.css" />
+  <script src="/assets/jquery-3.7.1.min.js"></script>
+  <script src="/semantic/semantic.min.js"></script>
+  <script src="/assets/leaflet/leaflet.js"></script>
+
+  <meta property="og:url" content="https://2019.indieweb.org/nyc">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IndieWebCamp NYC - October 5-6, 2019 - New York City, NY">
+  <meta property="og:description" content="IndieWebCamp NYC is an all-levels creatives collaboration hosted by Pace University in Manhattan for two days of keynotes, brainstorming, creating, teaching, and helping gain more control over our data and lives online! One of several 2019 IndieWebCamps and the seventh IndieWebCamp in NYC!">
+  <meta property="og:image" content="https://2019.indieweb.org/images/indiewebcamp-nyc-venues.jpg">
+
+  <script>
+  $(document)
+    .ready(function() {
+
+      // fix menu when passed
+      $('.masthead')
+        .visibility({
+          once: false,
+          onBottomPassed: function() {
+            $('.fixed.menu').transition('fade in');
+          },
+          onBottomPassedReverse: function() {
+            $('.fixed.menu').transition('fade out');
+          }
+        })
+      ;
+
+      // create sidebar and attach to menu open
+      $('.ui.sidebar')
+        .sidebar('attach events', '.toc.item')
+      ;
+
+    })
+  ;
+  </script>
+  <style>
+    body.show-banner {
+      padding-top: 40px !important;
+    }
+    body.show-banner .top.menu {
+      top: 40px;
+    }
+  </style>
+</head>
+<body class="h-event -show-banner">
+
+<!--
+<div style="display: block; position: fixed; top: 0; height: 40px; width: 100%; background: #E63630; text-align: center; z-index: 1000; color: white;">
+  <div style="padding: 10px;">
+    New: <a href="https://aaronparecki.com/2018/06/23/5/indieweb-summit" style="color: white; font-style: bold; text-decoration: underline;">Final details for IndieWeb Summit!</a>
+  </div>
+</div>
+-->
+
+<!-- Following Menu -->
+<div class="ui large top fixed hidden menu">
+  <div class="ui container">
+        <a class="active item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+<!--
+    <div class="right menu">
+      <div class="item">
+        <a class="ui primary button">Sign Up</a>
+      </div>
+    </div>
+ -->
+  </div>
+</div>
+
+<!-- Sidebar Menu -->
+<div class="ui vertical inverted sidebar menu">
+      <a class="active item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+</div>
+
+
+<!-- Page Contents -->
+<div class="pusher">
+  <div class="ui inverted vertical masthead center aligned segment gold-bkg">
+
+    <div class="ui container">
+      <div class="ui large secondary inverted pointing menu">
+        <a class="toc item">
+          <i class="sidebar icon"></i>
+        </a>
+            <a class="active item" href="#about">About</a>
+    <a class="item" href="#register">Register</a>
+    <a class="item" href="#schedule">Schedule</a>
+    <a class="item" href="#location">Location</a>
+    <a class="item" href="#sponsors">Sponsors</a>
+      </div>
+    </div>
+
+    <div class="ui text container event-header">
+
+      <h1 class="ui inverted header p-name">
+        IndieWebCamp NYC      </h1>
+
+      <h2>October 5-6, 2019</h2>
+      <h2>New York City, NY</h2>
+
+
+      <p class="summary p-summary">IndieWebCamp NYC is an all-levels creatives collaboration hosted by Pace University in Manhattan for two days of keynotes, brainstorming, creating, teaching, and helping gain more control over our data and lives online! One of several 2019 IndieWebCamps and the seventh IndieWebCamp in NYC!</p>
+
+    </div>
+
+  </div>
+
+<!-- 
+  <div class="ui vertical stripe segment" id="register">
+    <div class="ui text container">
+      <h3 class="ui header">Register</h3>
+
+
+
+    </div>
+  </div>
+-->
+  <div class="ui vertical stripe segment" id="code-of-conduct">
+    <div class="ui text container">
+      <h3 class="ui header">Code of Conduct</h3>
+      <p>All participants are expected to follow the
+        <a href="https://indieweb.org/code-of-conduct">IndieWeb Code of Conduct</a>
+        and the
+        <a href="https://www.mozilla.org/en-US/about/governance/policies/participation/">Mozilla Community Participation Guidelines</a>.
+        We take this seriously, and by attending IndieWeb Summit you agree to do the same.</p>
+      <p>Need help? You can reach the IndieWeb Code of Conduct responders through the email below.
+        Responders will be monitoring this email address throughout the event.</p>
+      <ul>
+        <li><a href="mailto:conduct@2019.indieweb.org">conduct@2019.indieweb.org</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ui vertical stripe segment h-feed" id="rsvps">
+    <div class="ui text container">
+      <h3 class="ui header" id="registrations-rsvps">Registrations</h3><div class="rsvps">          <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://www.enasco.com/">                <img src="https://2019.indieweb.org/img/nyc/903adb5f2be0c117a1cae8a7f8a31111.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://www.enasco.com/" class="p-name u-url">                  Prathmesh Pathak                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://abhishekjulania.com">                <img src="https://2019.indieweb.org/img/nyc/3c0a7a52f5caf5fcac8daa35652b2bdf.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://abhishekjulania.com" class="p-name u-url">                  Abhishek Julania                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/nyc/6e2c1d1025265437c395fdc68ff56c47.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Abbas Shamshi                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/nyc/0ebcf08c7e0a6eb1c0bf03c368f6980b.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Michael Farina                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/nyc/5a67484297c4860607a937ce7bd39e46.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Ankita Singh                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/nyc/3edce0e3669fbfbbd2c610e6f8e14c1f.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Pradeepti Upadhyayula                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/nyc/e62bc6abdfb4388e448fd5eb254680c6.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Teyi Tsai                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/nyc/615b8a4c53399ee4d1454a7f961e49d1.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Prathmesh Pathak                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/nyc/9737529d04e6b2b3073bfad1b2120893.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Kuntal Surwade                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://linkedin.com/in/debra-perlman">                <img src="https://2019.indieweb.org/img/nyc/0f2cdf72a1cfba03ed6849a35d9d897d.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://linkedin.com/in/debra-perlman" class="p-name u-url">                  Debra Perlman                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/nyc/5e1bc856709b83067ae043cc87bccb8f.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Amira Dhalla                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/nyc/f4c49426d7ead5bbd18aab536392422e.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Sanket C                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/nyc/8d60db31c3631318e0a87d1503b5a8a1.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Tiara Miller                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/nyc/d8790a19ba1f31a0ebe67855708cfad7.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Niaz Ahmed                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://mingmingqiu.com/">                <img src="https://2019.indieweb.org/img/nyc/304459e8af3e9ed96479c94914acc294.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://mingmingqiu.com/" class="p-name u-url">                  Mingming Qiu                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://tiaramiller.com">                <img src="https://2019.indieweb.org/img/nyc/8d60db31c3631318e0a87d1503b5a8a1.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://tiaramiller.com" class="p-name u-url">                  Tiara Miller                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://mfgriffin.com">                <img src="https://2019.indieweb.org/img/nyc/381f6cb90d910f1dc9f874d81ea2b8d1.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://mfgriffin.com" class="p-name u-url">                  Matthew Griffin                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+                              <img src="https://2019.indieweb.org/img/nyc/17aadb7de890004fb102bc783d96f5a5.jpg" width="48" height="48" class="photo u-photo">
+                          </div>
+            <div class="profile-info">
+              <div>
+                                  Nicole Shadowen                              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://dmitri.shuralyov.com">                <img src="https://2019.indieweb.org/img/nyc/7597ffc958d3487a075de4cea602ac4a.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://dmitri.shuralyov.com" class="p-name u-url">                  Dmitri Shuralyov                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://jshakespeare.com">                <img src="https://2019.indieweb.org/img/nyc/5d13f080fb909b8054d781b502e1d10a.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://jshakespeare.com" class="p-name u-url">                  James Shakespeare                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://rasulkireev.com">                <img src="https://2019.indieweb.org/img/nyc/f45f55ab6e81fc8cf41c399bb547ced2.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://rasulkireev.com" class="p-name u-url">                  Rasul Kireev                </a>              </div>
+            </div>
+          </div>
+          <div class="rsvp">
+        <div class="profile-info">
+          and 16 private registrations
+        </div>
+      </div></div><div style="clear:both;"></div><h3 class="ui header" id="remote-participants-rsvps">Remote Participants</h3><div class="rsvps">          <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="http://shakeel.github.io">                <img src="https://2019.indieweb.org/img/nyc/9ca9b350e41436edd38b0aefb7aacee4.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="http://shakeel.github.io" class="p-name u-url">                  Shakeel Mahate                </a>              </div>
+            </div>
+          </div>
+                    <div class="rsvp h-card">
+            <div class="profile-photo">
+              <a href="https://islandinthenet.com/">                <img src="https://2019.indieweb.org/img/nyc/7fa94585b903e6e183d6164b16b1b573.jpg" width="48" height="48" class="photo u-photo">
+              </a>            </div>
+            <div class="profile-info">
+              <div>
+                <a href="https://islandinthenet.com/" class="p-name u-url">                  Khürt Williams                </a>              </div>
+            </div>
+          </div>
+          <div class="rsvp">
+        <div class="profile-info">
+          and 1 private registrations
+        </div>
+      </div></div><div style="clear:both;"></div>
+      <h3 class="ui header" id="indie-rsvps">Indie RSVPs</h3>
+
+      <p>See <a href="https://indieweb.org/RSVP">indieweb.org/RSVP</a> for instructions on how to create an RSVP post. Once you've created the RSVP post which links to this page, send a Webmention and you'll appear below! Please make sure to still register for a ticket above though!</p>
+
+      <div class="rsvps">
+  <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://martymcgui.re/"><img src="/img/nyc/3bd75244dc89c74d270757b03214eda3.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://martymcgui.re/" class="p-name u-url">Marty McGuire</a>
+      </div>
+      <div class="permalink"><a href="https://martymcgui.re/2019/08/12/112520/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://quickthoughts.jgregorymcverry.com/profile/jgmac1106"><img src="/img/nyc/3ac71118570f85020867bf745f4a15cb.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://quickthoughts.jgregorymcverry.com/profile/jgmac1106" class="p-name u-url">Greg McVerry</a>
+      </div>
+      <div class="permalink"><a href="https://quickthoughts.jgregorymcverry.com/2019/08/13/yes-i-cant-wait-for-another-iwc-in-new-york">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://david.shanske.com/"><img src="/img/nyc/fa4d655240dfa5819480344f519057b1.png" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://david.shanske.com/" class="p-name u-url">David Shanske</a>
+      </div>
+      <div class="permalink"><a href="https://david.shanske.com/2019/08/22/2937/">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://tantek.com/"><img src="/img/nyc/6eacc3cb91b6a4144e93eca9c9243ebe.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://tantek.com/" class="p-name u-url">Tantek Çelik</a>
+      </div>
+      <div class="permalink"><a href="https://tantek.com/2019/275/t1/indiewebcamp-new-york-city">permalink</a></div>
+    </div>
+  </div>
+    <div class="rsvp h-card">
+    <div class="profile-photo">
+      <a href="https://dougbeal.com/"><img src="/img/nyc/78fcd95672a19f81bd68f696834d4e3a.jpg" width="48" height="48" class="photo u-photo"></a>
+    </div>
+    <div class="profile-info">
+      <div>
+        <a href="https://dougbeal.com/" class="p-name u-url">Douglas Beal</a>
+      </div>
+      <div class="permalink"><a href="http://dougbeal.com">permalink</a></div>
+    </div>
+  </div>
+  </div>
+<div style="clear:both;"></div>
+
+    </div>
+  </div>
+
+
+
+  <div class="ui vertical stripe segment" id="schedule">
+    <div class="ui text container">
+      <h3 class="ui header">Schedule</h3>
+      <p>
+  <i class="calendar icon"></i> <time class="dt-start" datetime="2019-10-05">October 5</time>-<time class="dt-end" datetime="2019-10-06">6</time>, 2019<br>
+</p>
+
+<div class="schedule-grid">
+  <div class="day h-event">
+    <div class="header gold-bkg">
+      <time class="dt-start" datetime="2019-10-04T18:00:00-0700">Friday, October 4th</time><br>
+      <span class="featured p-name">Pre-Camp Meetup</span>
+    </div>
+    <div class="summary p-description">
+      The Pre-Camp Meetup is an informal social meetup for IndieWebCamp participants to catch up and get to know each other before the weekend.
+    </div>
+    <div class="details">
+      <ul>
+        <li><span class="time">18:00</span> <span class="featured">Pre-Camp Meetup!</span></li>
+      </ul>
+      <span class="p-location h-card"><span class="p-name">Stone Street Restaurants</a><br><span class="p-street-address">Stone Street</span></span>
+      <p style="font-size:0.8em; margin-top: 1em;">Stone Street is an a narrow cobblestone street in the heart of the Financial District with tables and communal seating in the street, surrounded by a variety of food and drink options.</p>
+    </div>
+  </div>
+  <div class="day">
+    <div class="header orange-bkg">
+      Saturday, October 5<br>
+      <span class="featured">Keynotes &amp; Discussions</span>
+    </div>
+	<i class="marker icon"></i> <span class="h-card p-location"><span class="p-name">Siedenberg School, Pace University</span>, <span class="p-street-address">163 William St 2nd Floor</span>, <span class="p-locality">New York City</span>, <span class="p-region">New York</span></span>
+    <div class="summary">
+      Day 1 starts with keynotes and demos, then BarCamp-style brainstorming and discussion sessions.
+    </div>
+    <div class="details">
+      <ul>
+        <li><span class="time">08:30</span> Doors open, badges, coffee, and breakfast!</li>
+        <li><span class="time">09:00</span> <span class="featured"><a href="https://indieweb.org/2019/NYC/Schedule#Keynotes">Keynotes</a></span></li>
+        <li><span class="time">10:00</span> Introductions &amp; Sesssion Planning</li>
+        <li><span class="time">11:00</span> Session 1</li>
+        <li><span class="time">12:00</span> Group photo &amp; decentralized lunch</li>
+        <li><span class="time">13:00</span> Sessions</li>
+        <li><span class="time">16:30</span> Intro to Day 2</li>
+      </ul>
+    </div>
+  </div>
+  <div class="day">
+    <div class="header red-bkg">
+      Sunday, October 6<br>
+      <span class="featured">Create, Hack, Demo!</span>
+    </div>
+	<i class="marker icon"></i> <span class="h-card p-location"><span class="p-name">Pace University</span>, <span class="p-street-address">1 Pace Plaza</span>, <span class="p-locality">New York City</span>, <span class="p-region">New York</span></span>
+    <div class="summary">
+      Day 2 is for making things on and for your personal site! Collaborate with others or work on your own to improve at least one thing on your personal site, no matter how small or how epic.
+    </div>
+    <div class="details">
+      <ul>
+        <li><span class="time">08:30</span> Doors open, badges, coffee, and breakfast!</li>
+        <li><span class="time">09:00</span> Day 2 kickoff</li>
+        <li><span class="time">12:00</span> Group photo &amp; lunch</li>
+        <li><span class="time">13:00</span> Creating sessions continue</li>
+        <li><span class="time">16:30</span> Demos</li>
+        <li><span class="time">17:15</span> Closing and Cleanup</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<br>
+<p>Schedule is subject to change. View the <a href="https://indieweb.org/2019/NYC/Schedule">full schedule grid</a> on the IndieWeb wiki for the latest updates.</p>
+
+
+<!--
+<h3 class="ui header">Keynotes</h3>
+
+<div class="keynote-speakers">
+
+  <div class="speaker">
+    <a href="https://tantek.com/"><img src="/images/tantek.jpg"></a>
+    <p class="name">Tantek<br> Çelik</p>
+    <p class="role">State of the IndieWeb</p>
+  </div>
+
+  <div class="speaker">
+    <a href="https://kitt.hodsden.org/"><img src="/images/kitt-hodsden.jpg"></a>
+    <p class="name">Kitt<br> Hodsden</p>
+    <p class="role">On Contractions &amp; Expansions</p>
+  </div>
+
+  <div class="speaker">
+    <a href="https://mjordan.codes/"><img src="/images/mjordan.jpg"></a>
+    <p class="name">mJordan<br>&nbsp;</p>
+    <p class="role">Changing My Domain</p>
+  </div>
+
+  <div class="speaker">
+    <a href="https://martymcgui.re/"><img src="/images/schmarty.jpg"></a>
+    <p class="name">Marty<br> McGuire</p>
+    <p class="role">Own Your Mobile Experience</p>
+  </div>
+
+  <div class="speaker">
+    <a href="https://jacky.wtf/"><img src="/images/jacky.jpg"></a>
+    <p class="name">Jacky<br> Alciné</p>
+    <p class="role">Making the IndieWeb for All</p>
+  </div>
+
+</div>
+-->
+
+
+<!--
+<br>
+
+<h3>Related Events</h3>
+
+<p>There's a lot happening the week of IndieWeb Summit! Here are some related events. These events have their own registration process and community guidelines so please register on their respective websites!</p>
+
+<div class="related-event">
+  <h4>Tuesday, June 25: Donut.js</h4>
+  <p><b><a href="https://donutjs.club/">Donut.js</a></b> is a monthly meet-up in Portland, OR with a handful of wonderful talks on tech, creativity, community, and the places they come together.</p>
+  <p><a href="https://donutjs.club/" class="register-btn">Register Here</a> ($10 or free)</p>
+</div>
+
+<div class="related-event">
+  <h4>Wednesday, June 26: Homebrew Website Club</h4>
+  <p><b><a href="https://indieweb.org/events/2019-06-26-homebrew-website-club#Portland">Homebrew Website Club</a></b> is a meetup of people passionate about or interested in creating, improving, building, designing their own website.</p>
+  <p><a href="https://indieweb.org/events/2019-06-26-homebrew-website-club#Portland" class="register-btn">RSVP Here</a> (free, or just show up!)</p>
+</div>
+
+<div class="related-event">
+  <h4>Thursday, June 27: Hack the Dot</h4>
+  <p><b><a href="https://www.eventbrite.com/e/hack-the-dot-alchemy-code-lab-tickets-62233446915">Hack the Dot</a></b> is a two-hour hackathon where coding school students, junior developers, experienced developers, non developers, marketers, designers, and those with little or no computer programming skill come together to build ideas around a single domain name.</p>
+  <p><a href="https://www.eventbrite.com/e/hack-the-dot-alchemy-code-lab-tickets-62233446915" class="register-btn">Register Here</a> (free)</p>
+</div>
+
+<div class="related-event">
+  <h4>Saturday, June 29: Dat Night</h4>
+  <p><b><a href="https://datnight.org/">Dat Night</a></b> is for people excited
+  about the future of the internet, whether it's decentralized,
+  distributed, peer to peer, federated, or all of the above. Come out
+  for snacks, drinks, and friends!</p>
+  <p><a href="https://datnight.org/" class="register-btn">Register Here</a> ($5 or free)</p>
+</div>
+
+-->
+
+<style>
+.related-event {
+  margin-top: 3em;
+}
+.register-btn {
+  background: #4183c4;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+</style>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment orange-bkg" id="social-media-section">
+    <div class="ui text container">
+      <div style="font-size: 2em; text-align: center;" class="carrot-white">
+        #indiewebcamp
+      </div>
+      <div style="font-size: 4em; text-align: center;" class="social-media-icons">
+        <a href="https://indieweb.org"><i class="ui attach icon"></i></a>
+        <a href="https://twitter.com/indiewebcamp"><i class="ui twitter icon"></i></a>
+        <a href="https://www.facebook.com/indiewebcamp/"><i class="ui facebook icon"></i></a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="ui vertical stripe segment nopadding" style="border-bottom: 0;" id="location">
+    <div id="map"></div>
+  </div>
+
+
+  <!--
+  <div class="ui vertical stripe segment" id="travel-assistance">
+    <div class="ui text container">
+      <h3 class="ui header">Travel Assistance</h3>
+          </div>
+  </div>
+  -->
+
+  <div class="ui vertical stripe segment" id="sponsors">
+    <div class="ui text container">
+      <h3 class="ui header">Sponsors</h3>
+      <p>Special thanks to our sponsors who make it possible to provide food and space for IndieWebCamp NYC</p>
+
+<ul>
+
+  <li>
+    <span class="logo">
+      <a href="https://opencollective.com/indieweb"><img src="https://indieweb.org/sponsor-logos/full/opencollective-logo.svg" style="width: 70px;"></a>
+    </span>
+    <span class="description">Thanks to our backers on <a href="https://opencollective.com/indieweb">Open Collective</a> for their continued support!</span>
+  </li>
+
+<!--
+  <li>
+    <span class="logo">
+      <a href="https://mozilla.org"><img src="https://indieweb.org/sponsor-logos/full/mozilla-logo.png" style="width: 130px;"></a>
+    </span>
+    <span class="description"><a href="https://mozilla.org">Mozilla</a> is a non-profit organization helping to keep the Internet healthy, open and accessible to all.</span>
+  </li>
+
+  <li>
+    <span class="logo">
+      <a href="https://developer.okta.com/"><img src="https://indieweb.org/sponsor-logos/full/okta-logo.svg" style="width: 120px;"></a>
+    </span>
+    <span class="description"><a href="https://developer.okta.com">Okta</a> provides an API that seamlessly handles user registration and multi-factor authentication for your applications.</span>
+  </li>
+
+  <li>
+    <span class="logo">
+      <a href="https://name.com/"><img src="/assets/namelogo.png" style="width: 140px;"></a>
+    </span>
+    <span class="description"><a href="https://indieweb.org/Name.com">Name.com</a> provides domain names, web hosting, and super easy websites. Unicorns and rainbows come standard with our customer support.</span>
+  </li>
+-->
+  <!--
+  <li>
+    <span class="logo">
+      <a href="https://godaddy.com/"><img src="https://indieweb.org/sponsor-logos/full/godaddy-logo.png" style="width: 140px;"></a>
+    </span>
+    <span class="description"><a href="https://indieweb.org/GoDaddy">GoDaddy</a> is a domain registrar and hosting company that supports the IndieWeb principles.</span>
+  </li>
+
+  <li>
+    <span class="logo">
+      <a href="https://brid.gy/"><img src="https://indieweb.org/sponsor-logos/full/bridgy-logo.png" style="width: 140px;"></a>
+    </span>
+    <span class="description"><a href="http://brid.gy/">Bridgy</a> is an open source project and proxy that implements backfeed as a service. Bridgy sends webmentions for comments, likes, etc. on Facebook, Twitter, Google+, and Instagram.</span>
+  </li>
+  -->
+
+</ul>
+
+
+<h4 class="ui header">How to Sponsor</h4>
+<p>We would be thrilled to list you as a sponsor! See our sponsorship prospectus for details, or <a href="https://opencollective.com/indieweb">become a monthly supporter</a>.</p>
+<a class="ui button" href="https://indieweb.org/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Download Sponsorship Prospectus (PDF)</a>
+
+    </div>
+  </div>
+
+  <div class="ui inverted vertical footer segment gold-bkg">
+    <div class="ui container">
+      <p>IndieWebCamp NYC &bull; October 5-6, 2019 &bull; New York City, NY</p>
+      <ul>
+        <li><a href="https://indieweb.org/">IndieWebCamp Home Page</a></li>
+        <li><a href="https://indieweb.org/code-of-conduct">IndieWeb Code of Conduct</a></li>
+        <li><a href="https://indieweb.org/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf">Sponsorship Prospectus</a> (PDF)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+var map = L.map('map', {
+  scrollWheelZoom: false,
+  center: [40.71092, -74.00515],
+  zoom: 17
+});
+
+var layer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+});
+map.addLayer(layer);
+
+var marker = L.marker([40.7101649, -74.0059586]).addTo(map);
+marker.bindPopup("<b>Siedenberg School, Pace University</b><br/>163 William St Floor 2<br/>New York City, NY").openPopup();
+
+var marker2 = L.marker([40.71165, -74.00537]).addTo(map);
+marker2.bindPopup("<b>Pace University</b><br/>1 Pace Plaza<br/>New York City, NY");
+
+$(function(){
+  $(".popup").popup();
+});
+
+</script>
+</body>
+</html>
